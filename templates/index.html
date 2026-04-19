@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>LexiGrade</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:        #0e0e0f;
+    --surface:   #161618;
+    --border:    #272729;
+    --muted:     #555558;
+    --text:      #e8e8ea;
+    --dim:       #9999a2;
+    --accent:    #c8f135;
+
+    --beginner:     #22c55e;
+    --elementary:   #84cc16;
+    --intermediate: #f59e0b;
+    --advanced:     #f97316;
+    --expert:       #ef4444;
+
+    --radius: 6px;
+    --mono: 'DM Mono', monospace;
+    --sans: 'DM Sans', sans-serif;
+  }
+
+  html, body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+
+  /* ── Layout ── */
+  .shell {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  /* ── Header ── */
+  header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+  .logo {
+    font-family: var(--mono);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    color: var(--accent);
+  }
+  .tagline {
+    font-size: 12px;
+    color: var(--muted);
+    font-family: var(--mono);
+    letter-spacing: 0.04em;
+  }
+
+  /* ── Input area ── */
+  .input-block {
+    position: relative;
+    margin-bottom: 16px;
+  }
+  textarea {
+    width: 100%;
+    min-height: 160px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 16px;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.15s;
+  }
+  textarea::placeholder { color: var(--muted); }
+  textarea:focus { border-color: var(--accent); }
+
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  #wordCount {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  button#analyzeBtn {
+    background: var(--accent);
+    color: #0e0e0f;
+    border: none;
+    border-radius: var(--radius);
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 10px 24px;
+    cursor: pointer;
+    letter-spacing: 0.03em;
+    transition: opacity 0.15s;
+  }
+  button#analyzeBtn:hover { opacity: 0.85; }
+  button#analyzeBtn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+  /* ── Error ── */
+  .error-bar {
+    background: #2a1212;
+    border: 1px solid #5a2020;
+    border-radius: var(--radius);
+    color: #f87171;
+    font-family: var(--mono);
+    font-size: 12px;
+    padding: 10px 14px;
+    margin-bottom: 24px;
+    display: none;
+  }
+
+  /* ── Results ── */
+  #results { display: none; }
+
+  /* Score hero */
+  .score-hero {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    margin-bottom: 20px;
+  }
+  .score-number {
+    font-family: var(--mono);
+    font-size: 52px;
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    min-width: 90px;
+  }
+  .score-meta { flex: 1; }
+  .score-label {
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin-bottom: 4px;
+  }
+  .score-sub {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+
+  /* Progress bar */
+  .score-bar-wrap {
+    margin-top: 12px;
+    height: 3px;
+    background: var(--border);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .score-bar-fill {
+    height: 100%;
+    border-radius: 2px;
+    transition: width 0.6s cubic-bezier(0.16,1,0.3,1);
+  }
+
+  /* ── Grid panels ── */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  @media (max-width: 600px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+  }
+  .panel-title {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  /* Stat rows */
+  .stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--border);
+    gap: 8px;
+  }
+  .stat-row:last-child { border-bottom: none; }
+  .stat-key {
+    font-size: 12px;
+    color: var(--dim);
+    white-space: nowrap;
+  }
+  .stat-val {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 500;
+    text-align: right;
+  }
+
+  /* Formula bars */
+  .formula-item { margin-bottom: 10px; }
+  .formula-item:last-child { margin-bottom: 0; }
+  .formula-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+  }
+  .formula-name { font-size: 12px; color: var(--dim); }
+  .formula-val { font-family: var(--mono); font-size: 12px; }
+  .fbar-bg { height: 2px; background: var(--border); border-radius: 1px; }
+  .fbar-fill {
+    height: 2px;
+    border-radius: 1px;
+    background: var(--accent);
+    transition: width 0.5s ease;
+  }
+
+  /* Suggestions */
+  .suggestion {
+    font-size: 13px;
+    color: var(--dim);
+    line-height: 1.6;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .suggestion:first-child { padding-top: 0; }
+  .suggestion:last-child { border-bottom: none; padding-bottom: 0; }
+  .suggestion::before {
+    content: '→ ';
+    font-family: var(--mono);
+    color: var(--accent);
+  }
+
+  /* ML badge */
+  .ml-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #1a1a1c;
+    border: 1px solid var(--border);
+    border-radius: 99px;
+    padding: 4px 10px;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .ml-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  /* Loading spinner */
+  .spinner {
+    display: inline-block;
+    width: 14px; height: 14px;
+    border: 2px solid #333;
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    vertical-align: middle;
+    margin-right: 6px;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* Fade in */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .fade-up { animation: fadeUp 0.3s ease forwards; }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <header>
+    <span class="logo">LexiGrade</span>
+    <span class="tagline">hybrid readability analysis</span>
+  </header>
+
+  <!-- Input -->
+  <div class="input-block">
+    <textarea id="textInput" placeholder="Paste or type your text here…" spellcheck="false"></textarea>
+  </div>
+  <div class="row">
+    <span id="wordCount" class="mono">0 words</span>
+    <button id="analyzeBtn">Analyze →</button>
+  </div>
+
+  <!-- Error -->
+  <div class="error-bar" id="errorBar"></div>
+
+  <!-- Results -->
+  <div id="results">
+
+    <!-- Score hero -->
+    <div class="score-hero fade-up">
+      <div class="score-number" id="heroScore">—</div>
+      <div class="score-meta">
+        <div class="score-label" id="heroLabel">—</div>
+        <div class="score-sub" id="heroSub">—</div>
+        <div class="score-bar-wrap">
+          <div class="score-bar-fill" id="heroBar" style="width:0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats + Formulas -->
+    <div class="grid-2">
+
+      <div class="panel fade-up">
+        <div class="panel-title">Text Statistics</div>
+        <div class="stat-row"><span class="stat-key">Words</span><span class="stat-val" id="sWords">—</span></div>
+        <div class="stat-row"><span class="stat-key">Sentences</span><span class="stat-val" id="sSentences">—</span></div>
+        <div class="stat-row"><span class="stat-key">Avg sentence length</span><span class="stat-val" id="sASL">—</span></div>
+        <div class="stat-row"><span class="stat-key">Avg word length</span><span class="stat-val" id="sAWL">—</span></div>
+        <div class="stat-row"><span class="stat-key">Avg syllables/word</span><span class="stat-val" id="sSPW">—</span></div>
+        <div class="stat-row"><span class="stat-key">Polysyllables</span><span class="stat-val" id="sPoly">—</span></div>
+        <div class="stat-row"><span class="stat-key">Type-token ratio</span><span class="stat-val" id="sTTR">—</span></div>
+      </div>
+
+      <div class="panel fade-up">
+        <div class="panel-title">Readability Formulas</div>
+        <div class="formula-item">
+          <div class="formula-header">
+            <span class="formula-name">Flesch Reading Ease</span>
+            <span class="formula-val" id="fFRE">—</span>
+          </div>
+          <div class="fbar-bg"><div class="fbar-fill" id="bFRE" style="width:0%"></div></div>
+        </div>
+        <div class="formula-item">
+          <div class="formula-header">
+            <span class="formula-name">Flesch-Kincaid Grade</span>
+            <span class="formula-val" id="fFKG">—</span>
+          </div>
+          <div class="fbar-bg"><div class="fbar-fill" id="bFKG" style="width:0%"></div></div>
+        </div>
+        <div class="formula-item">
+          <div class="formula-header">
+            <span class="formula-name">Gunning Fog</span>
+            <span class="formula-val" id="fFOG">—</span>
+          </div>
+          <div class="fbar-bg"><div class="fbar-fill" id="bFOG" style="width:0%"></div></div>
+        </div>
+        <div class="formula-item">
+          <div class="formula-header">
+            <span class="formula-name">SMOG Index</span>
+            <span class="formula-val" id="fSMOG">—</span>
+          </div>
+          <div class="fbar-bg"><div class="fbar-fill" id="bSMOG" style="width:0%"></div></div>
+        </div>
+        <div class="formula-item">
+          <div class="formula-header">
+            <span class="formula-name">Coleman-Liau</span>
+            <span class="formula-val" id="fCLI">—</span>
+          </div>
+          <div class="fbar-bg"><div class="fbar-fill" id="bCLI" style="width:0%"></div></div>
+        </div>
+        <div class="formula-item">
+          <div class="formula-header">
+            <span class="formula-name">ARI</span>
+            <span class="formula-val" id="fARI">—</span>
+          </div>
+          <div class="fbar-bg"><div class="fbar-fill" id="bARI" style="width:0%"></div></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Suggestions -->
+    <div class="panel fade-up" style="margin-bottom:16px">
+      <div class="panel-title">Suggestions</div>
+      <div id="suggestions"></div>
+    </div>
+
+    <!-- ML details -->
+    <div class="panel fade-up">
+      <div class="panel-title">Model Details</div>
+      <div class="stat-row">
+        <span class="stat-key">ML score</span>
+        <span class="stat-val" id="dMLScore">—</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-key">ML label</span>
+        <span class="stat-val" id="dMLLabel">—</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-key">Confidence</span>
+        <span class="stat-val" id="dConf">—</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-key">Fusion method</span>
+        <span class="stat-val" id="dFusion">—</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-key">Source</span>
+        <span class="stat-val" id="dSource">—</span>
+      </div>
+    </div>
+
+  </div><!-- /results -->
+
+</div><!-- /shell -->
+
+<script>
+const textarea   = document.getElementById('textInput');
+const wordCount  = document.getElementById('wordCount');
+const analyzeBtn = document.getElementById('analyzeBtn');
+const errorBar   = document.getElementById('errorBar');
+const results    = document.getElementById('results');
+
+// Word counter
+textarea.addEventListener('input', () => {
+  const n = textarea.value.trim().split(/\s+/).filter(Boolean).length;
+  wordCount.textContent = `${n} word${n !== 1 ? 's' : ''}`;
+});
+
+// Analyze
+analyzeBtn.addEventListener('click', async () => {
+  const text = textarea.value.trim();
+  if (!text) return;
+
+  errorBar.style.display = 'none';
+  results.style.display  = 'none';
+  analyzeBtn.disabled    = true;
+  analyzeBtn.innerHTML   = '<span class="spinner"></span>Analyzing';
+
+  try {
+    const res  = await fetch('/analyze', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text }),
+    });
+    const data = await res.json();
+
+    if (!res.ok || data.error) {
+      showError(data.error || 'Something went wrong.');
+      return;
+    }
+
+    renderResults(data);
+
+  } catch (e) {
+    showError('Could not reach the server.');
+  } finally {
+    analyzeBtn.disabled  = false;
+    analyzeBtn.innerHTML = 'Analyze →';
+  }
+});
+
+function showError(msg) {
+  errorBar.textContent    = msg;
+  errorBar.style.display  = 'block';
+}
+
+function renderResults(d) {
+  const color = d.difficulty_color || '#f59e0b';
+
+  // Hero
+  document.getElementById('heroScore').textContent = d.difficulty_score.toFixed(1);
+  document.getElementById('heroScore').style.color = color;
+  document.getElementById('heroLabel').textContent = d.difficulty_label;
+  document.getElementById('heroLabel').style.color = color;
+  document.getElementById('heroSub').textContent   =
+    `ML: ${d.ml_label}  ·  ${d.ml_score.toFixed(1)} raw  ·  ${d.fusion_method} fusion`;
+  document.getElementById('heroBar').style.width      = `${d.difficulty_score}%`;
+  document.getElementById('heroBar').style.background = color;
+
+  // Stats
+  document.getElementById('sWords').textContent     = d.num_words;
+  document.getElementById('sSentences').textContent = d.num_sentences;
+  document.getElementById('sASL').textContent       = d.avg_sentence_length;
+  document.getElementById('sAWL').textContent       = d.avg_word_length;
+  document.getElementById('sSPW').textContent       = d.avg_syllables_per_word;
+  document.getElementById('sPoly').textContent      = d.num_polysyllables;
+  document.getElementById('sTTR').textContent       = d.ttr;
+
+  // Formulas — grade-level metrics capped at 20 for bar width
+  function gradeBar(val) { return Math.min(Math.max(val, 0) / 20 * 100, 100).toFixed(1); }
+  function freBar(val)   { return Math.min(Math.max(val, 0), 100).toFixed(1); }
+
+  document.getElementById('fFRE').textContent  = d.fre.toFixed(1);
+  document.getElementById('bFRE').style.width  = freBar(d.fre_pct) + '%';
+  document.getElementById('fFKG').textContent  = d.fkg.toFixed(1);
+  document.getElementById('bFKG').style.width  = gradeBar(d.fkg) + '%';
+  document.getElementById('fFOG').textContent  = d.fog.toFixed(1);
+  document.getElementById('bFOG').style.width  = gradeBar(d.fog) + '%';
+  document.getElementById('fSMOG').textContent = d.smog.toFixed(1);
+  document.getElementById('bSMOG').style.width = gradeBar(d.smog) + '%';
+  document.getElementById('fCLI').textContent  = d.coleman_liau.toFixed(1);
+  document.getElementById('bCLI').style.width  = gradeBar(d.coleman_liau) + '%';
+  document.getElementById('fARI').textContent  = d.ari.toFixed(1);
+  document.getElementById('bARI').style.width  = gradeBar(d.ari) + '%';
+
+  // Suggestions
+  const sugBox = document.getElementById('suggestions');
+  sugBox.innerHTML = (d.suggestions || [])
+    .map(s => `<div class="suggestion">${s}</div>`).join('');
+
+  // ML details
+  document.getElementById('dMLScore').textContent = d.ml_score.toFixed(2);
+  document.getElementById('dMLLabel').textContent = d.ml_label;
+  document.getElementById('dConf').textContent    =
+    typeof d.component_scores?.confidence !== 'undefined'
+      ? d.component_scores.confidence
+      : '—';
+  document.getElementById('dFusion').textContent  = d.fusion_method;
+  document.getElementById('dSource').textContent  = d.ml_source;
+
+  results.style.display = 'block';
+}
+</script>
+</body>
+</html>

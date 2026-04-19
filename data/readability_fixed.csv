@@ -1,0 +1,1005 @@
+text,label,score
+We play in the garden until it gets dark and then come inside.,Beginner,12.0
+She eats a biscuit with her tea.,Beginner,18
+The cow gives milk to the farmer.,Beginner,11.0
+He reads a comic book under the tree.,Beginner,9.0
+The company revised its annual budget to accommodate rising operational costs and workforce expansion.,Intermediate,54.3
+Gaussian process regression places a prior over function spaces and infers posterior predictions with calibrated uncertainty quantification.,Expert,83.3
+Market microstructure analysis examines how trading mechanisms influence price discovery and liquidity provision.,Advanced,69.9
+Graph neural networks propagate node features through localised aggregation operators defined on the adjacency structure.,Expert,92.8
+She puts on her socks and shoes and picks up her school bag.,Beginner,16.8
+She thanked the librarian for suggesting a book that matched her interests.,Elementary,24.5
+Doubly robust estimators remain consistent if either the propensity or outcome model is correctly specified.,Expert,89.7
+The school arranged a field trip to a nearby wildlife sanctuary.,Elementary,23.3
+The moon reflects sunlight and does not produce any light of its own.,Elementary,34.7
+Transfer learning leverages feature representations learned from large source domains to improve performance on data-scarce target tasks.,Advanced,67.0
+The butterfly goes through four stages before it becomes fully grown.,Elementary,22
+Endogenous growth models attribute long-run productivity gains to the accumulation of human capital and knowledge spillovers.,Advanced,65.6
+Cats sleep a lot.,Beginner,8.0
+He sweeps the floor with a broom.,Beginner,17.7
+The Merton model characterises corporate default as the event where asset value falls below the liability threshold at debt maturity.,Advanced,63.8
+I wear my shoes before going out.,Beginner,2
+The study found that dietary patterns significantly influence the prevalence of type-2 diabetes in adults.,Intermediate,46.9
+Confounding variables in observational studies necessitate careful covariate adjustment or instrumental variable approaches for causal identification.,Advanced,69.7
+"Conjugate priors permit closed-form posterior updates, but their restrictive functional forms often impose unrealistic assumptions on the likelihood.",Expert,92.3
+Passengers waited patiently on the platform as the delayed train finally arrived.,Elementary,30.6
+Environmental impact assessments are conducted before approving large-scale infrastructure development projects.,Intermediate,48.9
+Fiscal consolidation efforts must balance debt sustainability with the imperative to preserve public investment in productive capacity.,Advanced,71.4
+We eat rice and vegetables for dinner.,Beginner,3.9
+"The evaluation employed a difference-in-differences design with staggered adoption, controlling for time-invariant unobserved heterogeneity across jurisdictions.",Advanced,71.4
+Students decorated the classroom with colourful posters for the art exhibition.,Elementary,35.4
+"A comprehensive review of workplace safety regulations highlighted significant gaps in enforcement, particularly within the construction and mining sectors.",Intermediate,53.6
+NP-hardness of constraint satisfaction problems implies that no polynomial-time algorithm can solve them in the worst case unless P equals NP.,Expert,97
+Ergodicity of Markov chains guarantees that time-averaged empirical distributions converge to the stationary measure under mild regularity conditions.,Expert,86.7
+The baby laughs when she sees her toy.,Beginner,8.4
+The framework integrates multi-level governance structures with adaptive management principles to address the spatial and temporal mismatches inherent in transboundary environmental governance.,Advanced,74.5
+The bird sings outside the window.,Beginner,4.9
+The Laplace approximation fits a Gaussian to the posterior mode but fails to capture multi-modality in complex target distributions.,Expert,83.3
+"The soup is hot, so she waits.",Beginner,17.4
+We go home at five.,Beginner,9.0
+The university introduced mandatory internship components to bridge the gap between academic study and industry.,Intermediate,55.6
+The bias-variance decomposition formalises the fundamental trade-off between model flexibility and susceptibility to sampling noise.,Advanced,67.8
+The do-calculus provides a complete graphical criterion for identifying causal effects from observational distributions over structural causal models.,Expert,89.0
+The proportionality principle constrains administrative discretion by requiring that regulatory measures not exceed what is necessary to achieve legitimate objectives.,Advanced,71.3
+She colors a picture with her crayons.,Beginner,4.6
+She encouraged her shy friend to speak up during the group presentation.,Elementary,30.1
+Deforestation continues at an alarming rate despite international conservation commitments.,Intermediate,44.1
+Implementing evidence-based interventions in schools has shown measurable improvements in student outcomes.,Intermediate,56.3
+They organised a small fundraiser in the colony and donated the money to a nearby orphanage.,Elementary,27.0
+Regression discontinuity designs exploit sharp eligibility thresholds to identify local average treatment effects in quasi-experimental settings.,Expert,90.6
+Dogs like to run and play.,Beginner,15.2
+Jurisdictional conflicts in cross-border insolvency proceedings require harmonised legal frameworks to ensure equitable treatment of creditors.,Advanced,76.9
+Quarterly performance reviews help managers identify skill gaps and set meaningful targets for teams.,Intermediate,44.8
+The train journey from the city to the hills took nearly four hours.,Elementary,34.4
+The match ended in a draw after ninety minutes of exciting play.,Elementary,32.4
+"Social determinants such as income, housing, and education strongly influence long-term health outcomes.",Intermediate,46.7
+She apologized to her friend for forgetting their plan and rescheduled the meeting.,Elementary,35.2
+Submodular maximisation admits constant-factor approximation guarantees via greedy algorithms despite the intractability of exact optimisation.,Expert,83.5
+She ties her hair in a braid.,Beginner,7.7
+The procurement team renegotiated supplier contracts to achieve cost savings without reducing quality.,Intermediate,52.8
+The analysis revealed that urban areas disproportionately bear the burden of air pollution-related illness.,Intermediate,51.5
+He carefully wrapped the gift in bright paper and added a handwritten note before giving it away.,Elementary,27.0
+He stayed late after school to help the teacher arrange chairs and tables for the parent meeting.,Elementary,26.3
+Healthcare systems in low-income countries face chronic shortages of trained medical personnel and equipment.,Intermediate,56.9
+Pareto-improving reallocations exist when resources can be redistributed without reducing any agent's utility.,Advanced,66.9
+Semiparametric efficiency bounds constrain the asymptotic variance of regular estimators.,Expert,94.3
+The curriculum revision prioritised critical thinking over rote memorisation.,Intermediate,47.2
+The river level rose dangerously after three days of continuous heavy rainfall.,Elementary,33.0
+"Heteroscedasticity violates OLS efficiency assumptions, necessitating robust standard error estimation.",Advanced,62.9
+She started collecting stamps from letters sent by relatives across different countries.,Elementary,22.4
+Posterior contraction rates characterise Bayesian nonparametric consistency under misspecification.,Expert,86.6
+The asymptotic minimax rate for nonparametric density estimation under squared-error loss is determined by the smoothness class of the true density and the intrinsic dimensionality of the support.,Expert,84.0
+Algorithmic accountability frameworks must address the opacity of complex machine learning systems while preserving the computational efficiency that makes them operationally valuable.,Advanced,75.9
+Rising sea levels pose an existential threat to low-lying island nations and coastal urban populations.,Intermediate,46.2
+The bird builds a small nest in the tree using sticks and dry leaves.,Beginner,6.8
+"Factor models decompose asset returns into systematic risk premia and idiosyncratic noise, enabling more precise portfolio risk attribution.",Advanced,78
+Mediation analysis decomposes total treatment effects into direct paths and indirect paths through intermediate mechanistic variables.,Expert,93.1
+Lyapunov exponents characterise the rate of exponential divergence of nearby trajectories in chaotic dynamical systems.,Expert,95.9
+She booked her bus ticket in advance to avoid the last-minute rush.,Elementary,30.9
+"Universal adversarial perturbations transfer across inputs, revealing input-agnostic vulnerabilities in the learned decision boundaries.",Expert,89.7
+She loves painting pictures.,Beginner,11.4
+The integration of digital tools in classrooms has improved access to learning materials in rural areas.,Intermediate,57.7
+The photography club organized a contest where students captured nature pictures.,Elementary,28.2
+A small river flows behind the school.,Beginner,7.6
+Gradient accumulation strategies allow effective training of large-scale models under memory constraints imposed by finite hardware resources.,Advanced,77.1
+The findings challenge assumptions embedded in current public health guidelines.,Intermediate,50.9
+The widespread adoption of smartphones has transformed how information is accessed and consumed globally.,Intermediate,53.2
+"Plants need sunlight, water, and soil to grow healthy and strong.",Elementary,27.1
+He surprised his classmate with a hand-made birthday card and a small gift.,Elementary,32.7
+Deliberative democratic theory holds that legitimate political outcomes must emerge from inclusive processes of reasoned public justification.,Advanced,69.2
+The vegetables are fresh and green.,Beginner,11.5
+The asymmetric information problem in credit markets necessitates regulatory interventions to mitigate adverse selection and moral hazard.,Advanced,66.8
+Duration-convexity analysis quantifies the sensitivity of fixed-income portfolio value to parallel and non-parallel shifts in the yield curve.,Advanced,75.2
+Interior-point methods achieve polynomial-time complexity for linear programming by traversing the interior of the feasible polytope.,Expert,84.2
+The information-theoretic capacity of a discrete memoryless channel is achieved by the distribution over input symbols that maximises mutual information with the channel output.,Expert,97.0
+"Hamiltonian Monte Carlo exploits gradient information to propose distant states, dramatically improving mixing efficiency in high-dimensional posteriors.",Expert,91.6
+The representer theorem guarantees that RKHS regularised solutions are finite kernel expansions.,Expert,97
+Attention mechanisms in transformer architectures enable selective aggregation of contextual information across variable-length input sequences.,Advanced,62
+Variational autoencoders impose a Gaussian prior on the latent space to enable tractable inference.,Expert,86.6
+Snow falls softly on the ground.,Beginner,4.7
+She pours water into the pot and puts it on the stove to heat up.,Beginner,3.5
+It rains heavily today.,Beginner,8.1
+The house has a red roof.,Beginner,11.4
+He counts all the coins in his piggy bank and saves them carefully.,Beginner,13.9
+The sun feels warm on my face.,Beginner,18
+The principal-agent problem arises when contractual incentives fail to align delegated behaviour with the principal's welfare.,Advanced,62.8
+I like sweet fruits like mangoes.,Beginner,13.3
+"Renewable energy capacity has expanded rapidly, but storage technology remains a critical bottleneck.",Intermediate,49.0
+Arrow's impossibility theorem demonstrates that no collective choice rule can simultaneously satisfy all reasonable rationality axioms.,Advanced,73.3
+"The transmission mechanism of monetary policy operates with variable lags, complicating central bank efforts to achieve precise macroeconomic stabilisation.",Advanced,76.5
+The dentist recommended brushing twice a day and limiting sugary foods.,Elementary,22.6
+Pre-registration of hypotheses mitigates publication bias and strengthens the inferential validity of confirmatory research designs.,Advanced,73.7
+Epidemiologists tracked the spread of the respiratory illness using contact tracing and mobility data.,Intermediate,42
+Normative theories of distributive justice diverge fundamentally on whether equality of opportunity or equality of outcome is the appropriate benchmark.,Advanced,64.1
+Intellectual property regimes must reconcile the incentive function of exclusive rights with the social value of knowledge diffusion.,Advanced,63.1
+We travel to the city by bus.,Beginner,16.9
+The moon is bright tonight.,Beginner,7.1
+The Lucas critique argues that policy evaluation must account for the endogenous response of private agents' expectations.,Advanced,75.5
+She fills her water bottle before class.,Beginner,9.9
+The government allocated funds for reforestation programmes covering thousands of hectares of degraded land.,Intermediate,47.5
+The optimal tax literature suggests that income redistribution must be weighed against the deadweight losses of distortionary taxation.,Advanced,62
+Mental health awareness initiatives in schools aim to reduce stigma and improve early intervention rates.,Intermediate,57.4
+The outbreak investigation identified contaminated water as the primary source of the gastrointestinal infections.,Intermediate,51.1
+The postman delivers letters and packages to every house on the street.,Elementary,29.5
+Non-identifiability of latent variable models induces rotational invariance in factor loadings.,Expert,82
+The Ornstein-Uhlenbeck process is the unique stationary Gaussian Markov process with exponentially decaying autocovariance.,Expert,87.8
+Carbon pricing mechanisms attempt to internalise the environmental cost of greenhouse gas emissions.,Intermediate,43.8
+"Cross-validation provides a statistically principled estimate of generalisation error, reducing optimistic bias from in-sample performance metrics.",Advanced,65.6
+The weather forecast warned of strong winds and advised people to stay indoors.,Elementary,28.4
+Stakeholder engagement is essential during the early phases of policy development.,Intermediate,56.5
+Researchers documented a consistent decline in pollinator populations over the past two decades.,Intermediate,42
+The VC dimension of a hypothesis class determines the sample complexity required for distribution-free PAC learnability.,Expert,87.3
+She drank plenty of water throughout the day to stay hydrated in the heat.,Elementary,26.6
+She borrowed a recipe book from the library and tried a new dish.,Elementary,34.0
+Value-at-risk calculations systematically underestimate tail risk in the presence of fat-tailed return distributions and volatility clustering.,Advanced,68.8
+Measurement invariance testing is a prerequisite for meaningful latent variable comparisons across distinct population subgroups.,Advanced,78
+Currency misalignments induced by persistent capital flow imbalances can distort trade patterns and trigger competitive devaluations.,Advanced,69.7
+She made a shopping list so she would not forget any essential items.,Elementary,38
+The airport was crowded with travellers carrying heavy luggage and boarding passes.,Elementary,23.3
+Artificial intelligence tools are being integrated into customer service operations to handle routine enquiries.,Intermediate,48.5
+The correlation between income inequality and health disparities is well documented.,Intermediate,52.2
+Certified robustness guarantees require that no perturbation within a specified norm ball can alter the model's output class.,Expert,95.2
+She jumps rope with her friends.,Beginner,14.1
+He recorded the temperature outside every morning and noted the changes.,Elementary,34.9
+Standardised assessments are frequently criticised for failing to capture the full range of student abilities.,Intermediate,50.1
+The startup secured seed funding from investors after presenting a scalable revenue model.,Intermediate,42
+The vaccination campaign targeted remote communities that historically had limited access to healthcare facilities.,Intermediate,52.5
+She packed extra food in her lunchbox so she could share it with the friends who forgot theirs.,Elementary,37.4
+Incorporating heterogeneous agent behaviour into macroeconomic models produces distributional predictions that aggregate representative-agent models systematically fail to capture.,Advanced,66.1
+She completed her science project before the deadline and submitted it on time.,Elementary,38
+He draws a house with a chimney.,Beginner,15.4
+Sensitivity analysis for unmeasured confounding quantifies the degree of violation required to overturn a statistically significant causal estimate.,Expert,94.0
+Convergence of stochastic gradient descent in non-convex loss landscapes depends critically on learning rate schedules and gradient noise variance.,Expert,88.7
+Variational inference approximates intractable posterior distributions by optimising a lower bound on the log marginal likelihood.,Expert,92.3
+"Extreme weather events, including droughts and floods, are projected to increase in frequency and intensity.",Intermediate,53.4
+"The policy change affected thousands of households, requiring them to submit updated documentation.",Intermediate,47.3
+"She separated household waste into paper, plastic, and food scraps for recycling.",Elementary,26.8
+Randomised smoothing provides probabilistic robustness certificates by evaluating classifiers on Gaussian-perturbed inputs.,Expert,91.4
+Judicial interpretation of constitutional rights must balance individual liberties against compelling state interests under strict scrutiny standards.,Advanced,68.6
+The flowers bloom in spring.,Beginner,2
+Deconvolution of measurement error from observational data requires knowledge of the error distribution and introduces ill-posedness that regularisation strategies must address.,Expert,83.6
+She drinks a glass of cold water.,Beginner,6.9
+He returned the defective product to the shop and received a replacement.,Elementary,31.7
+She compared prices at three different stores before buying the best value item.,Elementary,26.4
+Replication failures in social psychology have prompted calls for mandatory open data sharing and pre-specified analysis protocols.,Advanced,72.2
+The rise in urban heat islands has prompted municipalities to increase green cover within city limits.,Intermediate,49.1
+Normalising flows transform simple base densities into complex target distributions via invertible mappings.,Expert,88.6
+Persistent homology tracks the birth and death of topological features across filtration scales in point cloud data.,Expert,92.2
+Mixed-methods designs integrate quantitative measurement with qualitative interpretation to produce more comprehensive explanatory accounts.,Advanced,77.0
+Convex relaxations of combinatorial optimisation problems yield tractable lower bounds that guide branch-and-bound search strategies.,Expert,86.7
+The organisation adopted a remote-work policy to improve employee well-being and reduce overhead costs.,Intermediate,42.6
+International climate agreements require wealthier nations to provide financial support to developing economies.,Intermediate,45.4
+Supply chain disruptions caused significant delays in product delivery across multiple retail sectors.,Intermediate,54.6
+The prisoner's dilemma structure of collective action problems explains why individually rational strategies often produce collectively suboptimal outcomes.,Advanced,74.7
+The room is quiet and tidy.,Beginner,14.4
+They play music in the park.,Beginner,5.8
+She read the safety instructions on the medicine bottle before measuring the exact dose required.,Elementary,33.4
+Regularisation techniques such as dropout and weight decay mitigate overfitting in deep neural networks with high-dimensional parameter spaces.,Advanced,72.8
+The children formed a queue and waited quietly while the teacher called them one by one.,Elementary,25.5
+He practised painting landscapes every weekend at the local art club.,Elementary,33.1
+The cat sits by the window.,Beginner,14.2
+He pours milk into the glass.,Beginner,6.3
+The evidence lower bound decomposes into the expected log-likelihood and the KL divergence between the variational and prior distributions.,Expert,94.4
+The doctrine of legitimate expectations imposes procedural constraints on public authorities seeking to depart from established administrative practice.,Advanced,68.7
+Instrumental variables achieve identification of local average treatment effects under monotonicity and exclusion restriction assumptions.,Expert,86.1
+"Adversarial training augments empirical risk minimisation with worst-case perturbations, improving robustness at the cost of standard accuracy.",Expert,95.0
+Constitutional entrenchment of fundamental rights constrains majoritarian legislative authority to protect minority interests from democratic overreach.,Advanced,65.9
+Stochastic differential equations govern diffusion processes where drift and volatility coefficients are functions of the state and time.,Expert,84.5
+Gromov-Wasserstein distance quantifies structural dissimilarity between metric measure spaces.,Expert,95.8
+The Fokker-Planck equation describes the temporal evolution of probability densities for Itô diffusion processes.,Expert,94.4
+The parrot repeats what we say.,Beginner,8.3
+The garden looked much better after they spent an afternoon weeding and watering.,Elementary,35.6
+The government's decision to subsidise electric vehicles has accelerated adoption among middle-income households who previously found the cost prohibitive.,Intermediate,43.1
+Small businesses are gradually adopting cloud-based accounting software to streamline financial management.,Intermediate,51.5
+"The children collected dry leaves, coloured them, and pasted them on chart paper to make a collage.",Elementary,24.2
+"Tensor decomposition methods extend matrix factorisation to multi-way arrays, enabling the identification of latent structure in high-order observational data.",Expert,84.5
+Two cats sleep on the warm roof.,Beginner,4.6
+He checked the bus timetable on the notice board before deciding which route to take home.,Elementary,28.8
+Firefighters wear protective gear when they rush to put out dangerous fires.,Elementary,30.7
+He practiced his speech every evening for the inter-school debate competition.,Elementary,38
+The legislation mandated a gradual phase-out of single-use plastics in packaging across all industries.,Intermediate,46.4
+Competency-based curricula allow students to progress at their own pace rather than following fixed timelines.,Intermediate,57.6
+
+Mixed-methods designs integrate quantitative measurement with qualitative interpretation to produce more comprehensive explanatory accounts.,Advanced,66.7
+They swim in the clear blue pool.,Beginner,12.0
+"The policy change affected thousands of households, requiring them to submit updated documentation.",Intermediate,51.7
+She compared prices at three different stores before buying the best value item.,Elementary,26.7
+Algorithmic accountability frameworks must address the opacity of complex machine learning systems while preserving the computational efficiency that makes them operationally valuable.,Advanced,65.3
+"Researchers tracking migration patterns discovered that economic instability, rather than conflict, was the primary driver of displacement in the region.",Intermediate,58
+Customer feedback surveys revealed consistent dissatisfaction with the response time of the support team.,Intermediate,45.4
+She borrowed her neighbour's umbrella because she forgot hers at home when it started raining.,Elementary,28.6
+He pours milk into the glass.,Beginner,7.3
+We travel to the city by bus.,Beginner,10.7
+He helps his sister with her homework.,Beginner,7.2
+She started collecting stamps from letters sent by relatives across different countries.,Elementary,25.3
+He opens the window to let in fresh air.,Beginner,16.2
+Convergence of stochastic gradient descent in non-convex loss landscapes depends critically on learning rate schedules and gradient noise variance.,Expert,94.7
+Stochastic differential equations govern diffusion processes where drift and volatility coefficients are functions of the state and time.,Expert,92.6
+Intellectual property regimes must reconcile the incentive function of exclusive rights with the social value of knowledge diffusion.,Advanced,76.2
+Pre-registration of hypotheses mitigates publication bias and strengthens the inferential validity of confirmatory research designs.,Advanced,77.5
+Duration-convexity analysis quantifies the sensitivity of fixed-income portfolio value to parallel and non-parallel shifts in the yield curve.,Advanced,73.5
+"Adversarial training augments empirical risk minimisation with worst-case perturbations, improving robustness at the cost of standard accuracy.",Expert,92.2
+Sensitivity analysis for unmeasured confounding quantifies the degree of violation required to overturn a statistically significant causal estimate.,Expert,89.7
+"The children collected dry leaves, coloured them, and pasted them on chart paper to make a collage.",Elementary,26.4
+"Renewable energy capacity has expanded rapidly, but storage technology remains a critical bottleneck.",Intermediate,54.9
+Market microstructure analysis examines how trading mechanisms influence price discovery and liquidity provision.,Advanced,73.7
+Transfer learning leverages feature representations learned from large source domains to improve performance on data-scarce target tasks.,Advanced,63.5
+The teacher organized a quiz competition to help students revise before exams.,Elementary,32.1
+The representer theorem guarantees that RKHS regularised solutions are finite kernel expansions.,Expert,83.8
+Gradient accumulation strategies allow effective training of large-scale models under memory constraints imposed by finite hardware resources.,Advanced,78
+The bias-variance decomposition formalises the fundamental trade-off between model flexibility and susceptibility to sampling noise.,Advanced,73.3
+The children sit in a circle and listen to the teacher read a story.,Beginner,16.8
+Lyapunov exponents characterise the rate of exponential divergence of nearby trajectories in chaotic dynamical systems.,Expert,91.0
+The VC dimension of a hypothesis class determines the sample complexity required for distribution-free PAC learnability.,Expert,84.8
+The dog wags its tail happily.,Beginner,2
+The proportionality principle constrains administrative discretion by requiring that regulatory measures not exceed what is necessary to achieve legitimate objectives.,Advanced,66.3
+Environmental impact assessments are conducted before approving large-scale infrastructure development projects.,Intermediate,56.6
+Regularisation techniques such as dropout and weight decay mitigate overfitting in deep neural networks with high-dimensional parameter spaces.,Advanced,68.5
+She made a shopping list so she would not forget any essential items.,Elementary,32.5
+He is tall and kind.,Beginner,16.4
+Gromov-Wasserstein distance quantifies structural dissimilarity between metric measure spaces.,Expert,87.5
+Regular exercise and a balanced diet help in maintaining a healthy lifestyle.,Elementary,32.9
+"The road was blocked due to heavy rainfall, so they took a longer route.",Elementary,34.1
+Researchers documented a consistent decline in pollinator populations over the past two decades.,Intermediate,43.7
+The fish is fried in a pan.,Beginner,13.1
+She turns off the lights before leaving.,Beginner,5.3
+The traffic police officer directed vehicles smoothly during peak morning hours.,Elementary,25.6
+Martingale representation theorems establish the completeness of market models with respect to hedgeable contingent claims.,Expert,87.5
+The school arranged a field trip to a nearby wildlife sanctuary.,Elementary,30.9
+She wakes up early every day.,Beginner,5.5
+The merger negotiations between the two firms extended over several months before reaching agreement.,Intermediate,54.0
+The moon reflects sunlight and does not produce any light of its own.,Elementary,23.4
+The asymmetric information problem in credit markets necessitates regulatory interventions to mitigate adverse selection and moral hazard.,Advanced,70.5
+"He gets up early, brushes his teeth, and eats a bowl of rice.",Beginner,13.2
+She ties her hair in a braid.,Beginner,14.5
+The committee reviewed the proposals and recommended two projects for immediate funding approval.,Intermediate,43.5
+Judicial interpretation of constitutional rights must balance individual liberties against compelling state interests under strict scrutiny standards.,Advanced,73.2
+She read the safety instructions on the medicine bottle before measuring the exact dose required.,Elementary,32.0
+He counts all the coins in his piggy bank and saves them carefully.,Beginner,7.2
+The study found that dietary patterns significantly influence the prevalence of type-2 diabetes in adults.,Intermediate,42
+Rising sea levels pose an existential threat to low-lying island nations and coastal urban populations.,Intermediate,48.8
+"She separated household waste into paper, plastic, and food scraps for recycling.",Elementary,22.9
+Doubly robust estimators remain consistent if either the propensity or outcome model is correctly specified.,Expert,85.3
+He checked the bus timetable on the notice board before deciding which route to take home.,Elementary,32.9
+Confounding variables in observational studies necessitate careful covariate adjustment or instrumental variable approaches for causal identification.,Advanced,73.1
+Urbanisation is accelerating in developing regions despite inadequate infrastructure capacity.,Intermediate,57.4
+A small river flows behind the school.,Beginner,8.7
+We water the plants in the morning.,Beginner,14.2
+The integration of digital tools in classrooms has improved access to learning materials in rural areas.,Intermediate,53.6
+The market was bustling with vendors selling fresh produce and handmade crafts.,Elementary,23.0
+"A comprehensive review of workplace safety regulations highlighted significant gaps in enforcement, particularly within the construction and mining sectors.",Intermediate,44.5
+She observed how a magnet attracted small iron pieces placed near it.,Elementary,31.9
+Endogenous growth models attribute long-run productivity gains to the accumulation of human capital and knowledge spillovers.,Advanced,69.9
+Passengers waited patiently on the platform as the delayed train finally arrived.,Elementary,22.2
+The garden looked much better after they spent an afternoon weeding and watering.,Elementary,34.6
+She explained her experiment results clearly to the rest of the class.,Elementary,27.6
+The cat sits by the window.,Beginner,11.2
+She thanked the librarian for suggesting a book that matched her interests.,Elementary,25.4
+Jurisdictional conflicts in cross-border insolvency proceedings require harmonised legal frameworks to ensure equitable treatment of creditors.,Advanced,71.1
+The pottery class taught students how to shape clay using their hands.,Elementary,23.1
+The prisoner's dilemma structure of collective action problems explains why individually rational strategies often produce collectively suboptimal outcomes.,Advanced,77.4
+Competency-based curricula allow students to progress at their own pace rather than following fixed timelines.,Intermediate,45.0
+The procurement team renegotiated supplier contracts to achieve cost savings without reducing quality.,Intermediate,50.8
+Endogeneity bias in panel regressions is addressed through fixed effects or instrumental variable strategies.,Advanced,76.2
+The children play hide and seek.,Beginner,4.1
+"Tensor decomposition methods extend matrix factorisation to multi-way arrays, enabling the identification of latent structure in high-order observational data.",Expert,93.0
+They worked together on the group assignment and submitted it before the deadline.,Elementary,35.0
+She raises her hand to answer.,Beginner,15.5
+Gaussian process regression places a prior over function spaces and infers posterior predictions with calibrated uncertainty quantification.,Expert,89.3
+He repaired broken bicycles in the neighbourhood and returned them without charge.,Elementary,35.5
+He feeds the fish every morning.,Beginner,3.8
+It rains heavily today.,Beginner,4.3
+Normalising flows transform simple base densities into complex target distributions via invertible mappings.,Expert,95.8
+The children formed a queue and waited quietly while the teacher called them one by one.,Elementary,36.4
+The intervention significantly reduced dropout rates among at-risk student populations.,Intermediate,45.9
+The widespread adoption of smartphones has transformed how information is accessed and consumed globally.,Intermediate,47.5
+Rain falls on the roof.,Beginner,15.9
+The Fokker-Planck equation describes the temporal evolution of probability densities for Itô diffusion processes.,Expert,82.5
+The doctor examined the patient carefully before prescribing any medicine.,Elementary,26.5
+She jumps rope with her friends.,Beginner,14.7
+Arrow's impossibility theorem demonstrates that no collective choice rule can simultaneously satisfy all reasonable rationality axioms.,Advanced,74.2
+Submodular maximisation admits constant-factor approximation guarantees via greedy algorithms despite the intractability of exact optimisation.,Expert,87.2
+Currency misalignments induced by persistent capital flow imbalances can distort trade patterns and trigger competitive devaluations.,Advanced,66.4
+He carefully wrapped the gift in bright paper and added a handwritten note before giving it away.,Elementary,37.6
+The analysis revealed that urban areas disproportionately bear the burden of air pollution-related illness.,Intermediate,56.8
+She smiles when her friend arrives.,Beginner,6.5
+Persistent homology tracks the birth and death of topological features across filtration scales in point cloud data.,Expert,88.9
+Standardised assessments are frequently criticised for failing to capture the full range of student abilities.,Intermediate,53.7
+Leaves fall from the trees in autumn.,Beginner,17.5
+The evidence lower bound decomposes into the expected log-likelihood and the KL divergence between the variational and prior distributions.,Expert,89.3
+The vaccination campaign targeted remote communities that historically had limited access to healthcare facilities.,Intermediate,46.8
+Constitutional entrenchment of fundamental rights constrains majoritarian legislative authority to protect minority interests from democratic overreach.,Advanced,72.2
+Value-at-risk calculations systematically underestimate tail risk in the presence of fat-tailed return distributions and volatility clustering.,Advanced,77.0
+Fiscal consolidation efforts must balance debt sustainability with the imperative to preserve public investment in productive capacity.,Advanced,68.6
+Small businesses are gradually adopting cloud-based accounting software to streamline financial management.,Intermediate,42.8
+Quarterly performance reviews help managers identify skill gaps and set meaningful targets for teams.,Intermediate,50.6
+The airport was crowded with travellers carrying heavy luggage and boarding passes.,Elementary,31.6
+He kicks the ball into the goal.,Beginner,4.5
+The legislation mandated a gradual phase-out of single-use plastics in packaging across all industries.,Intermediate,54.1
+Public health messaging proved more effective when delivered through trusted community figures.,Intermediate,53.9
+Normative theories of distributive justice diverge fundamentally on whether equality of opportunity or equality of outcome is the appropriate benchmark.,Advanced,62.6
+Asymptotic normality of MLE follows from Fisher information regularity conditions.,Expert,95.2
+The outbreak investigation identified contaminated water as the primary source of the gastrointestinal infections.,Intermediate,47.4
+The principal-agent problem arises when contractual incentives fail to align delegated behaviour with the principal's welfare.,Advanced,62.1
+The do-calculus provides a complete graphical criterion for identifying causal effects from observational distributions over structural causal models.,Expert,92.7
+The clock shows it is three o'clock.,Beginner,7.5
+We eat rice and vegetables for dinner.,Beginner,10.6
+Instrumental variables achieve identification of local average treatment effects under monotonicity and exclusion restriction assumptions.,Expert,83.3
+The flowers bloom in spring.,Beginner,9.8
+The correlation between income inequality and health disparities is well documented.,Intermediate,55.7
+Incorporating heterogeneous agent behaviour into macroeconomic models produces distributional predictions that aggregate representative-agent models systematically fail to capture.,Advanced,74.4
+He recorded the temperature outside every morning and noted the changes.,Elementary,29.2
+The government's decision to subsidise electric vehicles has accelerated adoption among middle-income households who previously found the cost prohibitive.,Intermediate,43.8
+Bayesian updating revises prior probability distributions in light of observed evidence to yield posterior beliefs.,Advanced,64.6
+Convex relaxations of combinatorial optimisation problems yield tractable lower bounds that guide branch-and-bound search strategies.,Expert,87.6
+The shop closes early on Sundays.,Beginner,4.0
+Manifold hypothesis posits that high-dimensional data concentrates near low-dimensional Riemannian submanifolds of the ambient space.,Expert,82
+International climate agreements require wealthier nations to provide financial support to developing economies.,Intermediate,50.1
+We play in the garden until it gets dark and then come inside.,Beginner,13.2
+"Conjugate priors permit closed-form posterior updates, but their restrictive functional forms often impose unrealistic assumptions on the likelihood.",Expert,82.8
+Expectation propagation achieves faster convergence than mean-field variational Bayes by iteratively matching local moment constraints.,Expert,95.0
+Spectral clustering embeds nodes via graph Laplacian eigenvectors before applying k-means.,Expert,82.5
+Variational inference approximates intractable posterior distributions by optimising a lower bound on the log marginal likelihood.,Expert,90.8
+Interior-point methods achieve polynomial-time complexity for linear programming by traversing the interior of the feasible polytope.,Expert,95.8
+She joined the drama club and found a new group of close friends.,Elementary,24.4
+The report identified three primary barriers to achieving universal access to quality education.,Intermediate,55.2
+The Lucas critique argues that policy evaluation must account for the endogenous response of private agents' expectations.,Advanced,75.8
+Dirichlet process mixture models provide a nonparametric Bayesian framework for clustering when the number of components is unknown.,Expert,91.3
+We buy bananas from the fruit shop.,Beginner,12.4
+Sustained investment in renewable energy infrastructure is economically and environmentally justified.,Intermediate,51.1
+Measurement invariance testing is a prerequisite for meaningful latent variable comparisons across distinct population subgroups.,Advanced,63.9
+She walks slowly to the market and buys some fresh bread and butter.,Beginner,15.7
+"The school's intervention programme combined mentoring, tutoring, and parental involvement to address chronic absenteeism among vulnerable students.",Intermediate,58
+The Merton model characterises corporate default as the event where asset value falls below the liability threshold at debt maturity.,Advanced,71.4
+He carries the heavy bag slowly.,Beginner,2.3
+Deliberative democratic theory holds that legitimate political outcomes must emerge from inclusive processes of reasoned public justification.,Advanced,64.2
+"Universal adversarial perturbations transfer across inputs, revealing input-agnostic vulnerabilities in the learned decision boundaries.",Expert,95.3
+Replication failures in social psychology have prompted calls for mandatory open data sharing and pre-specified analysis protocols.,Advanced,71.8
+"The transmission mechanism of monetary policy operates with variable lags, complicating central bank efforts to achieve precise macroeconomic stabilisation.",Advanced,65.0
+"Heteroscedasticity violates OLS efficiency assumptions, necessitating robust standard error estimation.",Advanced,71.5
+The university introduced mandatory internship components to bridge the gap between academic study and industry.,Intermediate,55.2
+The optimal tax literature suggests that income redistribution must be weighed against the deadweight losses of distortionary taxation.,Advanced,65.3
+The experiment showed that warm water dissolves sugar faster than cold water.,Elementary,35.6
+He returned the defective product to the shop and received a replacement.,Elementary,29.1
+The startup secured seed funding from investors after presenting a scalable revenue model.,Intermediate,44.9
+Certified robustness guarantees require that no perturbation within a specified norm ball can alter the model's output class.,Expert,91.7
+Cities with efficient public transport systems show measurably lower per-capita carbon emissions.,Intermediate,49.0
+Epidemiologists tracked the spread of the respiratory illness using contact tracing and mobility data.,Intermediate,44.9
+The doctrine of legitimate expectations imposes procedural constraints on public authorities seeking to depart from established administrative practice.,Advanced,68.0
+The photography club organized a contest where students captured nature pictures.,Elementary,38
+She borrowed a recipe book from the library and tried a new dish.,Elementary,29.2
+The rabbit hops across the garden.,Beginner,2
+The framework integrates multi-level governance structures with adaptive management principles to address the spatial and temporal mismatches inherent in transboundary environmental governance.,Advanced,62
+The river level rose dangerously after three days of continuous heavy rainfall.,Elementary,30.9
+He organised his study table before starting his homework every evening.,Elementary,36.9
+The information-theoretic capacity of a discrete memoryless channel is achieved by the distribution over input symbols that maximises mutual information with the channel output.,Expert,88.0
+Semiparametric efficiency bounds constrain the asymptotic variance of regular estimators.,Expert,84.1
+"Cross-validation provides a statistically principled estimate of generalisation error, reducing optimistic bias from in-sample performance metrics.",Advanced,68.4
+Snow falls softly on the ground.,Beginner,13.7
+The school library organized a reading week to encourage daily reading habits.,Elementary,29.1
+We run races in the playground.,Beginner,9.6
+NP-hardness of constraint satisfaction problems implies that no polynomial-time algorithm can solve them in the worst case unless P equals NP.,Expert,94.1
+Posterior contraction rates characterise Bayesian nonparametric consistency under misspecification.,Expert,84.1
+Pareto-improving reallocations exist when resources can be redistributed without reducing any agent's utility.,Advanced,63.1
+Regression discontinuity designs exploit sharp eligibility thresholds to identify local average treatment effects in quasi-experimental settings.,Expert,82
+Randomised smoothing provides probabilistic robustness certificates by evaluating classifiers on Gaussian-perturbed inputs.,Expert,89.5
+We sit on the grass and talk.,Beginner,8.8
+Deforestation continues at an alarming rate despite international conservation commitments.,Intermediate,50.3
+The butterfly goes through four stages before it becomes fully grown.,Elementary,28.4
+"Hamiltonian Monte Carlo exploits gradient information to propose distant states, dramatically improving mixing efficiency in high-dimensional posteriors.",Expert,95.6
+Non-identifiability of latent variable models induces rotational invariance in factor loadings.,Expert,95.4
+"Extreme weather events, including droughts and floods, are projected to increase in frequency and intensity.",Intermediate,49.7
+Implementing evidence-based interventions in schools has shown measurable improvements in student outcomes.,Intermediate,44.8
+The students performed a short play during the annual school celebration.,Elementary,34.9
+The asymptotic minimax rate for nonparametric density estimation under squared-error loss is determined by the smoothness class of the true density and the intrinsic dimensionality of the support.,Expert,95.4
+The fire keeps us warm.,Beginner,17.8
+Supply chain disruptions caused significant delays in product delivery across multiple retail sectors.,Intermediate,46.7
+The puppy follows her everywhere.,Beginner,6.6
+Artificial intelligence tools are being integrated into customer service operations to handle routine enquiries.,Intermediate,54.1
+Graph neural networks propagate node features through localised aggregation operators defined on the adjacency structure.,Expert,90.5
+The storm uprooted several trees and caused power cuts across the neighbourhood.,Elementary,26.7
+"Factor models decompose asset returns into systematic risk premia and idiosyncratic noise, enabling more precise portfolio risk attribution.",Advanced,71.1
+The match ended in a draw after ninety minutes of exciting play.,Elementary,38
+
+The Ornstein-Uhlenbeck process is the unique stationary Gaussian Markov process with exponentially decaying autocovariance.,Expert,87.7
+The bird builds a small nest in the tree using sticks and dry leaves.,Beginner,5.0
+I brush my teeth before sleeping.,Beginner,3.5
+We eat rice and vegetables for dinner.,Beginner,14.1
+The government allocated funds for reforestation programmes covering thousands of hectares of degraded land.,Intermediate,45.0
+The weather forecast warned of strong winds and advised people to stay indoors.,Elementary,31.0
+The correlation between income inequality and health disparities is well documented.,Intermediate,54.0
+Researchers documented a consistent decline in pollinator populations over the past two decades.,Intermediate,52.5
+Gaussian process regression places a prior over function spaces and infers posterior predictions with calibrated uncertainty quantification.,Expert,91.1
+The findings challenge assumptions embedded in current public health guidelines.,Intermediate,48.2
+The moon reflects sunlight and does not produce any light of its own.,Elementary,37.2
+We travel to the city by bus.,Beginner,18
+Instrumental variables achieve identification of local average treatment effects under monotonicity and exclusion restriction assumptions.,Expert,91.6
+"Conjugate priors permit closed-form posterior updates, but their restrictive functional forms often impose unrealistic assumptions on the likelihood.",Expert,82.1
+The airport was crowded with travellers carrying heavy luggage and boarding passes.,Elementary,25.1
+Supply chain disruptions caused significant delays in product delivery across multiple retail sectors.,Intermediate,42.6
+"The policy change affected thousands of households, requiring them to submit updated documentation.",Intermediate,45.3
+The do-calculus provides a complete graphical criterion for identifying causal effects from observational distributions over structural causal models.,Expert,86.8
+He pours milk into the glass.,Beginner,17.4
+Market microstructure analysis examines how trading mechanisms influence price discovery and liquidity provision.,Advanced,77.2
+Attention mechanisms in transformer architectures enable selective aggregation of contextual information across variable-length input sequences.,Advanced,75.5
+"Plants need sunlight, water, and soil to grow healthy and strong.",Elementary,37.2
+"Renewable energy capacity has expanded rapidly, but storage technology remains a critical bottleneck.",Intermediate,57.8
+Regression discontinuity designs exploit sharp eligibility thresholds to identify local average treatment effects in quasi-experimental settings.,Expert,92.5
+Variational autoencoders impose a Gaussian prior on the latent space to enable tractable inference.,Expert,94.9
+The prisoner's dilemma structure of collective action problems explains why individually rational strategies often produce collectively suboptimal outcomes.,Advanced,69.5
+They swim in the clear blue pool.,Beginner,4.4
+Sustained investment in renewable energy infrastructure is economically and environmentally justified.,Intermediate,56.1
+He feeds the fish every morning.,Beginner,15.8
+They organised a small fundraiser in the colony and donated the money to a nearby orphanage.,Elementary,25.9
+Competency-based curricula allow students to progress at their own pace rather than following fixed timelines.,Intermediate,48.7
+The outbreak investigation identified contaminated water as the primary source of the gastrointestinal infections.,Intermediate,42.7
+Standardised assessments are frequently criticised for failing to capture the full range of student abilities.,Intermediate,53.3
+Arrow's impossibility theorem demonstrates that no collective choice rule can simultaneously satisfy all reasonable rationality axioms.,Advanced,72.9
+She booked her bus ticket in advance to avoid the last-minute rush.,Elementary,31.5
+Cybersecurity threats have increased substantially as more critical infrastructure relies on networked systems.,Intermediate,49.0
+"Hamiltonian Monte Carlo exploits gradient information to propose distant states, dramatically improving mixing efficiency in high-dimensional posteriors.",Expert,87.0
+Small businesses are gradually adopting cloud-based accounting software to streamline financial management.,Intermediate,52.0
+Snow falls softly on the ground.,Beginner,6.3
+Convex relaxations of combinatorial optimisation problems yield tractable lower bounds that guide branch-and-bound search strategies.,Expert,93.4
+The bias-variance decomposition formalises the fundamental trade-off between model flexibility and susceptibility to sampling noise.,Advanced,69.9
+The asymptotic minimax rate for nonparametric density estimation under squared-error loss is determined by the smoothness class of the true density and the intrinsic dimensionality of the support.,Expert,97
+The school library organized a reading week to encourage daily reading habits.,Elementary,29.9
+Mixed-methods designs integrate quantitative measurement with qualitative interpretation to produce more comprehensive explanatory accounts.,Advanced,64.7
+The dentist recommended brushing twice a day and limiting sugary foods.,Elementary,26.8
+The train journey from the city to the hills took nearly four hours.,Elementary,27.0
+The framework integrates multi-level governance structures with adaptive management principles to address the spatial and temporal mismatches inherent in transboundary environmental governance.,Advanced,71.7
+He cycled to the market every morning to fetch fresh vegetables and milk.,Elementary,33.2
+The VC dimension of a hypothesis class determines the sample complexity required for distribution-free PAC learnability.,Expert,83.7
+Regular exercise and a balanced diet help in maintaining a healthy lifestyle.,Elementary,26.6
+Graph neural networks propagate node features through localised aggregation operators defined on the adjacency structure.,Expert,88.7
+The sun feels warm on my face.,Beginner,11.7
+The doctor examined the patient carefully before prescribing any medicine.,Elementary,31.1
+The parrot repeats what we say.,Beginner,12.5
+The startup secured seed funding from investors after presenting a scalable revenue model.,Intermediate,55.2
+The school arranged a field trip to a nearby wildlife sanctuary.,Elementary,29.6
+He checked the bus timetable on the notice board before deciding which route to take home.,Elementary,35.8
+Bayesian updating revises prior probability distributions in light of observed evidence to yield posterior beliefs.,Advanced,65.4
+"Social determinants such as income, housing, and education strongly influence long-term health outcomes.",Intermediate,56.1
+Gromov-Wasserstein distance quantifies structural dissimilarity between metric measure spaces.,Expert,92.4
+The vaccination campaign targeted remote communities that historically had limited access to healthcare facilities.,Intermediate,50.3
+The teacher reads a short story aloud.,Beginner,6.7
+Asymptotic normality of MLE follows from Fisher information regularity conditions.,Expert,85.7
+We go home at five.,Beginner,9.6
+"The children collected dry leaves, coloured them, and pasted them on chart paper to make a collage.",Elementary,23.4
+The storm uprooted several trees and caused power cuts across the neighbourhood.,Elementary,30.4
+The analysis revealed that urban areas disproportionately bear the burden of air pollution-related illness.,Intermediate,54.8
+The representer theorem guarantees that RKHS regularised solutions are finite kernel expansions.,Expert,96.5
+The river level rose dangerously after three days of continuous heavy rainfall.,Elementary,32.4
+"Factor models decompose asset returns into systematic risk premia and idiosyncratic noise, enabling more precise portfolio risk attribution.",Advanced,64.7
+He kicks the ball into the goal.,Beginner,9.4
+He followed the doctor's advice and rested completely for two days to recover.,Elementary,36.6
+Deforestation continues at an alarming rate despite international conservation commitments.,Intermediate,56.5
+The evidence lower bound decomposes into the expected log-likelihood and the KL divergence between the variational and prior distributions.,Expert,86.3
+She drank plenty of water throughout the day to stay hydrated in the heat.,Elementary,33.2
+Jurisdictional conflicts in cross-border insolvency proceedings require harmonised legal frameworks to ensure equitable treatment of creditors.,Advanced,63.7
+The puppy follows her everywhere.,Beginner,4.5
+"Extreme weather events, including droughts and floods, are projected to increase in frequency and intensity.",Intermediate,51.7
+Normalising flows transform simple base densities into complex target distributions via invertible mappings.,Expert,89.5
+Value-at-risk calculations systematically underestimate tail risk in the presence of fat-tailed return distributions and volatility clustering.,Advanced,62.3
+"Adversarial training augments empirical risk minimisation with worst-case perturbations, improving robustness at the cost of standard accuracy.",Expert,93.7
+They worked together on the group assignment and submitted it before the deadline.,Elementary,30.4
+The postman delivers letters and packages to every house on the street.,Elementary,34.5
+He noticed that fewer birds visited the garden since the large tree was cut down.,Elementary,23.1
+Duration-convexity analysis quantifies the sensitivity of fixed-income portfolio value to parallel and non-parallel shifts in the yield curve.,Advanced,68.5
+She listens to a song on her phone.,Beginner,12.8
+"The evaluation employed a difference-in-differences design with staggered adoption, controlling for time-invariant unobserved heterogeneity across jurisdictions.",Advanced,73.3
+Variational inference approximates intractable posterior distributions by optimising a lower bound on the log marginal likelihood.,Expert,84.8
+Randomised smoothing provides probabilistic robustness certificates by evaluating classifiers on Gaussian-perturbed inputs.,Expert,91.2
+The fish is fried in a pan.,Beginner,7.4
+She ties her hair in a braid.,Beginner,11.3
+Lyapunov exponents characterise the rate of exponential divergence of nearby trajectories in chaotic dynamical systems.,Expert,94.5
+The organisation adopted a remote-work policy to improve employee well-being and reduce overhead costs.,Intermediate,57.0
+Mediation analysis decomposes total treatment effects into direct paths and indirect paths through intermediate mechanistic variables.,Expert,84.5
+The Lucas critique argues that policy evaluation must account for the endogenous response of private agents' expectations.,Advanced,78
+The rabbit hops across the garden.,Beginner,17.1
+Artificial intelligence tools are being integrated into customer service operations to handle routine enquiries.,Intermediate,53.1
+Ergodicity of Markov chains guarantees that time-averaged empirical distributions converge to the stationary measure under mild regularity conditions.,Expert,87.2
+The children formed a queue and waited quietly while the teacher called them one by one.,Elementary,33.7
+Gradient accumulation strategies allow effective training of large-scale models under memory constraints imposed by finite hardware resources.,Advanced,70.0
+His pencil is short and sharp.,Beginner,5.0
+She thanked the librarian for suggesting a book that matched her interests.,Elementary,34.7
+She apologized to her friend for forgetting their plan and rescheduled the meeting.,Elementary,37.9
+The family spent the entire Sunday afternoon planting flowers and vegetables in their backyard garden.,Elementary,22
+She writes her name on the paper.,Beginner,17.1
+Judicial interpretation of constitutional rights must balance individual liberties against compelling state interests under strict scrutiny standards.,Advanced,76.5
+A cool wind blows in the morning.,Beginner,10.7
+Replication failures in social psychology have prompted calls for mandatory open data sharing and pre-specified analysis protocols.,Advanced,66.5
+The principal-agent problem arises when contractual incentives fail to align delegated behaviour with the principal's welfare.,Advanced,64.3
+He loses his pen and looks for it.,Beginner,12.5
+Automation in manufacturing has raised concerns about long-term employment prospects for low-skilled workers.,Intermediate,48.4
+The proportionality principle constrains administrative discretion by requiring that regulatory measures not exceed what is necessary to achieve legitimate objectives.,Advanced,70.4
+The company revised its annual budget to accommodate rising operational costs and workforce expansion.,Intermediate,45.5
+The students performed a short play during the annual school celebration.,Elementary,26.0
+He fixed the broken shelf using a few tools from the garage.,Elementary,32.6
+"Heteroscedasticity violates OLS efficiency assumptions, necessitating robust standard error estimation.",Advanced,63.1
+"The school's intervention programme combined mentoring, tutoring, and parental involvement to address chronic absenteeism among vulnerable students.",Intermediate,50.8
+She made a shopping list so she would not forget any essential items.,Elementary,29.0
+Constitutional entrenchment of fundamental rights constrains majoritarian legislative authority to protect minority interests from democratic overreach.,Advanced,75.7
+Deliberative democratic theory holds that legitimate political outcomes must emerge from inclusive processes of reasoned public justification.,Advanced,67.9
+The river flows quietly through the fields.,Beginner,16.6
+Endogeneity bias in panel regressions is addressed through fixed effects or instrumental variable strategies.,Advanced,67.1
+Carbon pricing mechanisms attempt to internalise the environmental cost of greenhouse gas emissions.,Intermediate,48.2
+Measurement invariance testing is a prerequisite for meaningful latent variable comparisons across distinct population subgroups.,Advanced,64.9
+The asymmetric information problem in credit markets necessitates regulatory interventions to mitigate adverse selection and moral hazard.,Advanced,62.5
+She turns off the lights before leaving.,Beginner,12.9
+Posterior contraction rates characterise Bayesian nonparametric consistency under misspecification.,Expert,90.9
+Intellectual property regimes must reconcile the incentive function of exclusive rights with the social value of knowledge diffusion.,Advanced,73.6
+The street is quiet at night.,Beginner,11.5
+She packed extra food in her lunchbox so she could share it with the friends who forgot theirs.,Elementary,30.4
+She encouraged her shy friend to speak up during the group presentation.,Elementary,33.4
+I like sweet fruits like mangoes.,Beginner,10.2
+We buy bananas from the fruit shop.,Beginner,14.3
+The intervention significantly reduced dropout rates among at-risk student populations.,Intermediate,50.6
+Healthcare systems in low-income countries face chronic shortages of trained medical personnel and equipment.,Intermediate,47.6
+She completed her science project before the deadline and submitted it on time.,Elementary,22.4
+The Laplace approximation fits a Gaussian to the posterior mode but fails to capture multi-modality in complex target distributions.,Expert,96.8
+He surprised his classmate with a hand-made birthday card and a small gift.,Elementary,36.2
+He sweeps the floor with a broom.,Beginner,2.6
+Transfer learning leverages feature representations learned from large source domains to improve performance on data-scarce target tasks.,Advanced,72.0
+He stayed late after school to help the teacher arrange chairs and tables for the parent meeting.,Elementary,30.4
+The report identified three primary barriers to achieving universal access to quality education.,Intermediate,50.5
+NP-hardness of constraint satisfaction problems implies that no polynomial-time algorithm can solve them in the worst case unless P equals NP.,Expert,96.3
+Deconvolution of measurement error from observational data requires knowledge of the error distribution and introduces ill-posedness that regularisation strategies must address.,Expert,91.2
+He recorded the temperature outside every morning and noted the changes.,Elementary,23.7
+The information-theoretic capacity of a discrete memoryless channel is achieved by the distribution over input symbols that maximises mutual information with the channel output.,Expert,88.8
+The shop closes early on Sundays.,Beginner,2
+The table is made of wood.,Beginner,3.7
+The doctrine of legitimate expectations imposes procedural constraints on public authorities seeking to depart from established administrative practice.,Advanced,77.2
+Spectral clustering embeds nodes via graph Laplacian eigenvectors before applying k-means.,Expert,91.5
+Cities with efficient public transport systems show measurably lower per-capita carbon emissions.,Intermediate,43.5
+Urbanisation is accelerating in developing regions despite inadequate infrastructure capacity.,Intermediate,53.8
+Rising sea levels pose an existential threat to low-lying island nations and coastal urban populations.,Intermediate,49.8
+He carefully wrapped the gift in bright paper and added a handwritten note before giving it away.,Elementary,23.6
+Implementing evidence-based interventions in schools has shown measurable improvements in student outcomes.,Intermediate,42
+Pareto-improving reallocations exist when resources can be redistributed without reducing any agent's utility.,Advanced,68.7
+She read the safety instructions on the medicine bottle before measuring the exact dose required.,Elementary,27.3
+Currency misalignments induced by persistent capital flow imbalances can distort trade patterns and trigger competitive devaluations.,Advanced,68.0
+The optimal tax literature suggests that income redistribution must be weighed against the deadweight losses of distortionary taxation.,Advanced,73.7
+Persistent homology tracks the birth and death of topological features across filtration scales in point cloud data.,Expert,83.8
+She borrowed a recipe book from the library and tried a new dish.,Elementary,22.3
+Manifold hypothesis posits that high-dimensional data concentrates near low-dimensional Riemannian submanifolds of the ambient space.,Expert,84.3
+"The transmission mechanism of monetary policy operates with variable lags, complicating central bank efforts to achieve precise macroeconomic stabilisation.",Advanced,74.3
+The moon is bright tonight.,Beginner,11.1
+The rise in urban heat islands has prompted municipalities to increase green cover within city limits.,Intermediate,47.7
+The integration of digital tools in classrooms has improved access to learning materials in rural areas.,Intermediate,46.1
+Customer feedback surveys revealed consistent dissatisfaction with the response time of the support team.,Intermediate,42.3
+The classroom is clean and bright.,Beginner,3.8
+The committee reviewed the proposals and recommended two projects for immediate funding approval.,Intermediate,42.2
+The baby laughs when she sees her toy.,Beginner,13.6
+The legislation mandated a gradual phase-out of single-use plastics in packaging across all industries.,Intermediate,45.0
+"A comprehensive review of workplace safety regulations highlighted significant gaps in enforcement, particularly within the construction and mining sectors.",Intermediate,58
+She raises her hand to answer.,Beginner,5.9
+Algorithmic accountability frameworks must address the opacity of complex machine learning systems while preserving the computational efficiency that makes them operationally valuable.,Advanced,63.0
+We run races in the playground.,Beginner,7.6
+He practised painting landscapes every weekend at the local art club.,Elementary,36.1
+Regularisation techniques such as dropout and weight decay mitigate overfitting in deep neural networks with high-dimensional parameter spaces.,Advanced,71.5
+Certified robustness guarantees require that no perturbation within a specified norm ball can alter the model's output class.,Expert,85.7
+Semiparametric efficiency bounds constrain the asymptotic variance of regular estimators.,Expert,92.1
+Endogenous growth models attribute long-run productivity gains to the accumulation of human capital and knowledge spillovers.,Advanced,72.8
+Normative theories of distributive justice diverge fundamentally on whether equality of opportunity or equality of outcome is the appropriate benchmark.,Advanced,66.2
+Doubly robust estimators remain consistent if either the propensity or outcome model is correctly specified.,Expert,90.1
+International climate agreements require wealthier nations to provide financial support to developing economies.,Intermediate,46.6
+The procurement team renegotiated supplier contracts to achieve cost savings without reducing quality.,Intermediate,52.4
+Two cats sleep on the warm roof.,Beginner,18
+Incorporating heterogeneous agent behaviour into macroeconomic models produces distributional predictions that aggregate representative-agent models systematically fail to capture.,Advanced,70.1
+She explained her experiment results clearly to the rest of the class.,Elementary,24.6
+Pre-registration of hypotheses mitigates publication bias and strengthens the inferential validity of confirmatory research designs.,Advanced,75.0
+Interior-point methods achieve polynomial-time complexity for linear programming by traversing the interior of the feasible polytope.,Expert,89.4
+Fiscal consolidation efforts must balance debt sustainability with the imperative to preserve public investment in productive capacity.,Advanced,66.9
+Stochastic differential equations govern diffusion processes where drift and volatility coefficients are functions of the state and time.,Expert,82
+He draws a house with a chimney.,Beginner,6.7
+She loves painting pictures.,Beginner,7.3
+We sit together and eat breakfast.,Beginner,7.9
+Dirichlet process mixture models provide a nonparametric Bayesian framework for clustering when the number of components is unknown.,Expert,88.4
+Submodular maximisation admits constant-factor approximation guarantees via greedy algorithms despite the intractability of exact optimisation.,Expert,85.2
+The Merton model characterises corporate default as the event where asset value falls below the liability threshold at debt maturity.,Advanced,73.9
+Expectation propagation achieves faster convergence than mean-field variational Bayes by iteratively matching local moment constraints.,Expert,84.9
+She wakes up early every day.,Beginner,14.1
+"Universal adversarial perturbations transfer across inputs, revealing input-agnostic vulnerabilities in the learned decision boundaries.",Expert,95.8
+
+The information-theoretic capacity of a discrete memoryless channel is achieved by the distribution over input symbols that maximises mutual information with the channel output.,Expert,94.9
+The study found that dietary patterns significantly influence the prevalence of type-2 diabetes in adults.,Intermediate,57.3
+Martingale representation theorems establish the completeness of market models with respect to hedgeable contingent claims.,Expert,97
+Persistent homology tracks the birth and death of topological features across filtration scales in point cloud data.,Expert,90.3
+They worked together on the group assignment and submitted it before the deadline.,Elementary,34.8
+Convex relaxations of combinatorial optimisation problems yield tractable lower bounds that guide branch-and-bound search strategies.,Expert,86.6
+Cybersecurity threats have increased substantially as more critical infrastructure relies on networked systems.,Intermediate,53.5
+"She separated household waste into paper, plastic, and food scraps for recycling.",Elementary,38
+Deliberative democratic theory holds that legitimate political outcomes must emerge from inclusive processes of reasoned public justification.,Advanced,70.5
+The principal-agent problem arises when contractual incentives fail to align delegated behaviour with the principal's welfare.,Advanced,62.3
+The Laplace approximation fits a Gaussian to the posterior mode but fails to capture multi-modality in complex target distributions.,Expert,82.9
+She compared prices at three different stores before buying the best value item.,Elementary,36.7
+The weather forecast warned of strong winds and advised people to stay indoors.,Elementary,24.7
+Market microstructure analysis examines how trading mechanisms influence price discovery and liquidity provision.,Advanced,73.8
+The storm uprooted several trees and caused power cuts across the neighbourhood.,Elementary,27.1
+She borrowed her neighbour's umbrella because she forgot hers at home when it started raining.,Elementary,33.5
+"The evaluation employed a difference-in-differences design with staggered adoption, controlling for time-invariant unobserved heterogeneity across jurisdictions.",Advanced,70.1
+Dirichlet process mixture models provide a nonparametric Bayesian framework for clustering when the number of components is unknown.,Expert,86.8
+He returned the defective product to the shop and received a replacement.,Elementary,29.1
+They play music in the park.,Beginner,15.2
+The startup secured seed funding from investors after presenting a scalable revenue model.,Intermediate,47.0
+The Merton model characterises corporate default as the event where asset value falls below the liability threshold at debt maturity.,Advanced,70.0
+The Ornstein-Uhlenbeck process is the unique stationary Gaussian Markov process with exponentially decaying autocovariance.,Expert,89.9
+The match ended in a draw after ninety minutes of exciting play.,Elementary,37.8
+She drank plenty of water throughout the day to stay hydrated in the heat.,Elementary,22.8
+The doctrine of legitimate expectations imposes procedural constraints on public authorities seeking to depart from established administrative practice.,Advanced,63.5
+The organisation adopted a remote-work policy to improve employee well-being and reduce overhead costs.,Intermediate,52.2
+"Factor models decompose asset returns into systematic risk premia and idiosyncratic noise, enabling more precise portfolio risk attribution.",Advanced,69.5
+Semiparametric efficiency bounds constrain the asymptotic variance of regular estimators.,Expert,82.8
+He feeds the fish every morning.,Beginner,18
+Normalising flows transform simple base densities into complex target distributions via invertible mappings.,Expert,97
+Non-identifiability of latent variable models induces rotational invariance in factor loadings.,Expert,92.0
+The traffic police officer directed vehicles smoothly during peak morning hours.,Elementary,26.0
+"Social determinants such as income, housing, and education strongly influence long-term health outcomes.",Intermediate,56.9
+"Universal adversarial perturbations transfer across inputs, revealing input-agnostic vulnerabilities in the learned decision boundaries.",Expert,85.2
+Attention mechanisms in transformer architectures enable selective aggregation of contextual information across variable-length input sequences.,Advanced,66.0
+She borrowed a recipe book from the library and tried a new dish.,Elementary,35.7
+Duration-convexity analysis quantifies the sensitivity of fixed-income portfolio value to parallel and non-parallel shifts in the yield curve.,Advanced,64.9
+The school library organized a reading week to encourage daily reading habits.,Elementary,38.0
+Students decorated the classroom with colourful posters for the art exhibition.,Elementary,33.6
+The prisoner's dilemma structure of collective action problems explains why individually rational strategies often produce collectively suboptimal outcomes.,Advanced,71.4
+"Tensor decomposition methods extend matrix factorisation to multi-way arrays, enabling the identification of latent structure in high-order observational data.",Expert,85.0
+The doctor examined the patient carefully before prescribing any medicine.,Elementary,27.1
+The government allocated funds for reforestation programmes covering thousands of hectares of degraded land.,Intermediate,49.6
+She completed her science project before the deadline and submitted it on time.,Elementary,32.4
+We travel to the city by bus.,Beginner,13.7
+Deconvolution of measurement error from observational data requires knowledge of the error distribution and introduces ill-posedness that regularisation strategies must address.,Expert,95.2
+The postman delivers letters and packages to every house on the street.,Elementary,32.4
+"Heteroscedasticity violates OLS efficiency assumptions, necessitating robust standard error estimation.",Advanced,75.8
+Mixed-methods designs integrate quantitative measurement with qualitative interpretation to produce more comprehensive explanatory accounts.,Advanced,73.1
+I brush my teeth before sleeping.,Beginner,6.6
+The Lucas critique argues that policy evaluation must account for the endogenous response of private agents' expectations.,Advanced,65.6
+He noticed that fewer birds visited the garden since the large tree was cut down.,Elementary,25.5
+The proportionality principle constrains administrative discretion by requiring that regulatory measures not exceed what is necessary to achieve legitimate objectives.,Advanced,77.1
+She apologized to her friend for forgetting their plan and rescheduled the meeting.,Elementary,24.5
+Regularisation techniques such as dropout and weight decay mitigate overfitting in deep neural networks with high-dimensional parameter spaces.,Advanced,76.4
+Pareto-improving reallocations exist when resources can be redistributed without reducing any agent's utility.,Advanced,71.4
+The correlation between income inequality and health disparities is well documented.,Intermediate,50.5
+Stochastic differential equations govern diffusion processes where drift and volatility coefficients are functions of the state and time.,Expert,89.8
+Regression discontinuity designs exploit sharp eligibility thresholds to identify local average treatment effects in quasi-experimental settings.,Expert,89.0
+The cow gives milk to the farmer.,Beginner,12.8
+The classroom is clean and bright.,Beginner,15.6
+She likes red apples.,Beginner,11.6
+He recorded the temperature outside every morning and noted the changes.,Elementary,24.5
+The university introduced mandatory internship components to bridge the gap between academic study and industry.,Intermediate,58
+Incorporating heterogeneous agent behaviour into macroeconomic models produces distributional predictions that aggregate representative-agent models systematically fail to capture.,Advanced,62.8
+The students performed a short play during the annual school celebration.,Elementary,22
+Gromov-Wasserstein distance quantifies structural dissimilarity between metric measure spaces.,Expert,91.7
+Customer feedback surveys revealed consistent dissatisfaction with the response time of the support team.,Intermediate,57.7
+Asymptotic normality of MLE follows from Fisher information regularity conditions.,Expert,91.3
+The Fokker-Planck equation describes the temporal evolution of probability densities for Itô diffusion processes.,Expert,89.6
+She apologized and helped pick up the books she had knocked over.,Elementary,33.6
+Supply chain disruptions caused significant delays in product delivery across multiple retail sectors.,Intermediate,43.3
+"Adversarial training augments empirical risk minimisation with worst-case perturbations, improving robustness at the cost of standard accuracy.",Expert,85.0
+Environmental impact assessments are conducted before approving large-scale infrastructure development projects.,Intermediate,56.5
+Measurement invariance testing is a prerequisite for meaningful latent variable comparisons across distinct population subgroups.,Advanced,74.9
+She packs a lunch box every morning.,Beginner,3.1
+The integration of digital tools in classrooms has improved access to learning materials in rural areas.,Intermediate,54.2
+Endogeneity bias in panel regressions is addressed through fixed effects or instrumental variable strategies.,Advanced,67.8
+The bread smells nice and fresh.,Beginner,11.6
+Submodular maximisation admits constant-factor approximation guarantees via greedy algorithms despite the intractability of exact optimisation.,Expert,95.3
+Certified robustness guarantees require that no perturbation within a specified norm ball can alter the model's output class.,Expert,87.6
+The teacher reads a short story aloud.,Beginner,12.1
+He opens the window to let in fresh air.,Beginner,17.0
+Expectation propagation achieves faster convergence than mean-field variational Bayes by iteratively matching local moment constraints.,Expert,92.1
+Ergodicity of Markov chains guarantees that time-averaged empirical distributions converge to the stationary measure under mild regularity conditions.,Expert,83.6
+She turns off the lights before leaving.,Beginner,15.2
+Artificial intelligence tools are being integrated into customer service operations to handle routine enquiries.,Intermediate,53.2
+Doubly robust estimators remain consistent if either the propensity or outcome model is correctly specified.,Expert,88.1
+Bayesian updating revises prior probability distributions in light of observed evidence to yield posterior beliefs.,Advanced,75.4
+He carries the heavy bag slowly.,Beginner,10.2
+The VC dimension of a hypothesis class determines the sample complexity required for distribution-free PAC learnability.,Expert,83.3
+"Hamiltonian Monte Carlo exploits gradient information to propose distant states, dramatically improving mixing efficiency in high-dimensional posteriors.",Expert,94.7
+The merger negotiations between the two firms extended over several months before reaching agreement.,Intermediate,49.9
+Confounding variables in observational studies necessitate careful covariate adjustment or instrumental variable approaches for causal identification.,Advanced,64.4
+Variational autoencoders impose a Gaussian prior on the latent space to enable tractable inference.,Expert,93.7
+"The policy change affected thousands of households, requiring them to submit updated documentation.",Intermediate,51.2
+Gradient accumulation strategies allow effective training of large-scale models under memory constraints imposed by finite hardware resources.,Advanced,63.5
+The children formed a queue and waited quietly while the teacher called them one by one.,Elementary,38
+The rise in urban heat islands has prompted municipalities to increase green cover within city limits.,Intermediate,48.5
+The vegetables are fresh and green.,Beginner,11.2
+She explained her experiment results clearly to the rest of the class.,Elementary,30.3
+The airport was crowded with travellers carrying heavy luggage and boarding passes.,Elementary,25.0
+The children sit in a circle and listen to the teacher read a story.,Beginner,15.8
+The flowers bloom in spring.,Beginner,3.6
+It rains heavily today.,Beginner,8.7
+Intellectual property regimes must reconcile the incentive function of exclusive rights with the social value of knowledge diffusion.,Advanced,68.7
+"A comprehensive review of workplace safety regulations highlighted significant gaps in enforcement, particularly within the construction and mining sectors.",Intermediate,46.2
+Spectral clustering embeds nodes via graph Laplacian eigenvectors before applying k-means.,Expert,90.8
+Implementing evidence-based interventions in schools has shown measurable improvements in student outcomes.,Intermediate,45.7
+"The transmission mechanism of monetary policy operates with variable lags, complicating central bank efforts to achieve precise macroeconomic stabilisation.",Advanced,65.6
+Teacher training programmes increasingly emphasise inclusive pedagogy to support students with diverse needs.,Intermediate,47.9
+The analysis revealed that urban areas disproportionately bear the burden of air pollution-related illness.,Intermediate,45.2
+Value-at-risk calculations systematically underestimate tail risk in the presence of fat-tailed return distributions and volatility clustering.,Advanced,76.6
+The vaccination campaign targeted remote communities that historically had limited access to healthcare facilities.,Intermediate,54.3
+She folds her clothes neatly.,Beginner,11.7
+She puts on her socks and shoes and picks up her school bag.,Beginner,5.3
+Firefighters wear protective gear when they rush to put out dangerous fires.,Elementary,26.8
+Passengers waited patiently on the platform as the delayed train finally arrived.,Elementary,29.1
+Regular exercise and a balanced diet help in maintaining a healthy lifestyle.,Elementary,27.4
+Interior-point methods achieve polynomial-time complexity for linear programming by traversing the interior of the feasible polytope.,Expert,93.4
+Mental health awareness initiatives in schools aim to reduce stigma and improve early intervention rates.,Intermediate,47.3
+The dog wags its tail happily.,Beginner,15.7
+Randomised smoothing provides probabilistic robustness certificates by evaluating classifiers on Gaussian-perturbed inputs.,Expert,86.7
+Carbon pricing mechanisms attempt to internalise the environmental cost of greenhouse gas emissions.,Intermediate,44.6
+The procurement team renegotiated supplier contracts to achieve cost savings without reducing quality.,Intermediate,43.9
+"Plants need sunlight, water, and soil to grow healthy and strong.",Elementary,29.2
+The report identified three primary barriers to achieving universal access to quality education.,Intermediate,44.4
+We go home at five.,Beginner,6.3
+Transfer learning leverages feature representations learned from large source domains to improve performance on data-scarce target tasks.,Advanced,75.3
+The legislation mandated a gradual phase-out of single-use plastics in packaging across all industries.,Intermediate,50.1
+The intervention significantly reduced dropout rates among at-risk student populations.,Intermediate,43.8
+She eats a biscuit with her tea.,Beginner,3.4
+He stayed late after school to help the teacher arrange chairs and tables for the parent meeting.,Elementary,29.4
+The asymmetric information problem in credit markets necessitates regulatory interventions to mitigate adverse selection and moral hazard.,Advanced,71.5
+Arrow's impossibility theorem demonstrates that no collective choice rule can simultaneously satisfy all reasonable rationality axioms.,Advanced,75.6
+The findings challenge assumptions embedded in current public health guidelines.,Intermediate,49.2
+Instrumental variables achieve identification of local average treatment effects under monotonicity and exclusion restriction assumptions.,Expert,87.2
+Jurisdictional conflicts in cross-border insolvency proceedings require harmonised legal frameworks to ensure equitable treatment of creditors.,Advanced,72.3
+He pours milk into the glass.,Beginner,16.2
+She read the safety instructions on the medicine bottle before measuring the exact dose required.,Elementary,37.6
+The framework integrates multi-level governance structures with adaptive management principles to address the spatial and temporal mismatches inherent in transboundary environmental governance.,Advanced,67.2
+Urbanisation is accelerating in developing regions despite inadequate infrastructure capacity.,Intermediate,43.7
+The committee reviewed the proposals and recommended two projects for immediate funding approval.,Intermediate,42.7
+She packed extra food in her lunchbox so she could share it with the friends who forgot theirs.,Elementary,24.3
+"Cross-validation provides a statistically principled estimate of generalisation error, reducing optimistic bias from in-sample performance metrics.",Advanced,64.7
+The outbreak investigation identified contaminated water as the primary source of the gastrointestinal infections.,Intermediate,52.0
+"He gets up early, brushes his teeth, and eats a bowl of rice.",Beginner,2.9
+She started collecting stamps from letters sent by relatives across different countries.,Elementary,22.6
+Manifold hypothesis posits that high-dimensional data concentrates near low-dimensional Riemannian submanifolds of the ambient space.,Expert,84.7
+She joined the drama club and found a new group of close friends.,Elementary,22
+He repaired broken bicycles in the neighbourhood and returned them without charge.,Elementary,30.9
+Cities with efficient public transport systems show measurably lower per-capita carbon emissions.,Intermediate,49.5
+She encouraged her shy friend to speak up during the group presentation.,Elementary,29.5
+He helps his mother wash the dishes.,Beginner,8.9
+Graph neural networks propagate node features through localised aggregation operators defined on the adjacency structure.,Expert,95.4
+He catches the ball with both hands.,Beginner,15.6
+The representer theorem guarantees that RKHS regularised solutions are finite kernel expansions.,Expert,83.3
+Currency misalignments induced by persistent capital flow imbalances can distort trade patterns and trigger competitive devaluations.,Advanced,71.0
+He carefully wrapped the gift in bright paper and added a handwritten note before giving it away.,Elementary,22.4
+Convergence of stochastic gradient descent in non-convex loss landscapes depends critically on learning rate schedules and gradient noise variance.,Expert,94.3
+He fixed the broken shelf using a few tools from the garage.,Elementary,32.3
+Algorithmic accountability frameworks must address the opacity of complex machine learning systems while preserving the computational efficiency that makes them operationally valuable.,Advanced,77.9
+NP-hardness of constraint satisfaction problems implies that no polynomial-time algorithm can solve them in the worst case unless P equals NP.,Expert,92.1
+Replication failures in social psychology have prompted calls for mandatory open data sharing and pre-specified analysis protocols.,Advanced,63.2
+"Conjugate priors permit closed-form posterior updates, but their restrictive functional forms often impose unrealistic assumptions on the likelihood.",Expert,88.1
+He helps his sister with her homework.,Beginner,15.1
+The children play hide and seek.,Beginner,15.2
+"Researchers tracking migration patterns discovered that economic instability, rather than conflict, was the primary driver of displacement in the region.",Intermediate,56.7
+A small river flows behind the school.,Beginner,9.0
+Competency-based curricula allow students to progress at their own pace rather than following fixed timelines.,Intermediate,53.5
+Automation in manufacturing has raised concerns about long-term employment prospects for low-skilled workers.,Intermediate,42.6
+She ties her hair in a braid.,Beginner,5.2
+The sky turns orange in the evening.,Beginner,2.8
+Judicial interpretation of constitutional rights must balance individual liberties against compelling state interests under strict scrutiny standards.,Advanced,76.8
+The bias-variance decomposition formalises the fundamental trade-off between model flexibility and susceptibility to sampling noise.,Advanced,73.9
+The moon reflects sunlight and does not produce any light of its own.,Elementary,32.7
+Normative theories of distributive justice diverge fundamentally on whether equality of opportunity or equality of outcome is the appropriate benchmark.,Advanced,64.8
+She colors a picture with her crayons.,Beginner,10.5
+Epidemiologists tracked the spread of the respiratory illness using contact tracing and mobility data.,Intermediate,56.1
+Rising sea levels pose an existential threat to low-lying island nations and coastal urban populations.,Intermediate,52.0
+Pre-registration of hypotheses mitigates publication bias and strengthens the inferential validity of confirmatory research designs.,Advanced,68.4
+The shop closes early on Sundays.,Beginner,5.4
+The asymptotic minimax rate for nonparametric density estimation under squared-error loss is determined by the smoothness class of the true density and the intrinsic dimensionality of the support.,Expert,95.7
+"Extreme weather events, including droughts and floods, are projected to increase in frequency and intensity.",Intermediate,53.3
+Deforestation continues at an alarming rate despite international conservation commitments.,Intermediate,42
+We water the plants in the morning.,Beginner,10.4
+She pours water into the pot and puts it on the stove to heat up.,Beginner,6.9
+I like sweet fruits like mangoes.,Beginner,4.3
+The baby laughs when she sees her toy.,Beginner,5.9
+The optimal tax literature suggests that income redistribution must be weighed against the deadweight losses of distortionary taxation.,Advanced,75.1
+Gaussian process regression places a prior over function spaces and infers posterior predictions with calibrated uncertainty quantification.,Expert,85.1
+He draws a house with a chimney.,Beginner,4.3
+"Renewable energy capacity has expanded rapidly, but storage technology remains a critical bottleneck.",Intermediate,54.1
+Fiscal consolidation efforts must balance debt sustainability with the imperative to preserve public investment in productive capacity.,Advanced,62
+Two cats sleep on the warm roof.,Beginner,9.1
+He organised his study table before starting his homework every evening.,Elementary,37.0
+Mediation analysis decomposes total treatment effects into direct paths and indirect paths through intermediate mechanistic variables.,Expert,83.8
+We buy bananas from the fruit shop.,Beginner,4.4
+The market was bustling with vendors selling fresh produce and handmade crafts.,Elementary,33.4
+
+He noticed that fewer birds visited the garden since the large tree was cut down.,Elementary,36.7
+The moon is bright tonight.,Beginner,16.7
+Manifold hypothesis posits that high-dimensional data concentrates near low-dimensional Riemannian submanifolds of the ambient space.,Expert,87.9
+"She separated household waste into paper, plastic, and food scraps for recycling.",Elementary,22.2
+"The evaluation employed a difference-in-differences design with staggered adoption, controlling for time-invariant unobserved heterogeneity across jurisdictions.",Advanced,75.9
+Cybersecurity threats have increased substantially as more critical infrastructure relies on networked systems.,Intermediate,58
+The Fokker-Planck equation describes the temporal evolution of probability densities for Itô diffusion processes.,Expert,85.8
+She joined the drama club and found a new group of close friends.,Elementary,31.4
+The government allocated funds for reforestation programmes covering thousands of hectares of degraded land.,Intermediate,53.9
+She wakes up early every day.,Beginner,15.2
+Pre-registration of hypotheses mitigates publication bias and strengthens the inferential validity of confirmatory research designs.,Advanced,77.8
+Arrow's impossibility theorem demonstrates that no collective choice rule can simultaneously satisfy all reasonable rationality axioms.,Advanced,63.6
+He catches the ball with both hands.,Beginner,8.6
+Snow falls softly on the ground.,Beginner,12.6
+The bread smells nice and fresh.,Beginner,8.2
+We buy bananas from the fruit shop.,Beginner,2.6
+Teacher training programmes increasingly emphasise inclusive pedagogy to support students with diverse needs.,Intermediate,56.2
+Normative theories of distributive justice diverge fundamentally on whether equality of opportunity or equality of outcome is the appropriate benchmark.,Advanced,76.7
+She explained her experiment results clearly to the rest of the class.,Elementary,31.0
+"The policy change affected thousands of households, requiring them to submit updated documentation.",Intermediate,53.6
+Variational autoencoders impose a Gaussian prior on the latent space to enable tractable inference.,Expert,88.7
+The report identified three primary barriers to achieving universal access to quality education.,Intermediate,53.6
+The teacher organized a quiz competition to help students revise before exams.,Elementary,38
+The school arranged a field trip to a nearby wildlife sanctuary.,Elementary,30.1
+Martingale representation theorems establish the completeness of market models with respect to hedgeable contingent claims.,Expert,94.6
+The garden looked much better after they spent an afternoon weeding and watering.,Elementary,34.6
+Students decorated the classroom with colourful posters for the art exhibition.,Elementary,23.5
+Gaussian process regression places a prior over function spaces and infers posterior predictions with calibrated uncertainty quantification.,Expert,91.2
+The street is quiet at night.,Beginner,15.8
+Supply chain disruptions caused significant delays in product delivery across multiple retail sectors.,Intermediate,52.4
+He practiced his speech every evening for the inter-school debate competition.,Elementary,28.7
+The moon reflects sunlight and does not produce any light of its own.,Elementary,29.5
+International climate agreements require wealthier nations to provide financial support to developing economies.,Intermediate,56.6
+Firefighters wear protective gear when they rush to put out dangerous fires.,Elementary,37.3
+The family spent the entire Sunday afternoon planting flowers and vegetables in their backyard garden.,Elementary,33.8
+She puts on her socks and shoes and picks up her school bag.,Beginner,11.5
+The study found that dietary patterns significantly influence the prevalence of type-2 diabetes in adults.,Intermediate,42.6
+"The road was blocked due to heavy rainfall, so they took a longer route.",Elementary,34.5
+Stakeholder engagement is essential during the early phases of policy development.,Intermediate,46.6
+He helps his mother wash the dishes.,Beginner,8.4
+The asymmetric information problem in credit markets necessitates regulatory interventions to mitigate adverse selection and moral hazard.,Advanced,72.9
+Convergence of stochastic gradient descent in non-convex loss landscapes depends critically on learning rate schedules and gradient noise variance.,Expert,84.0
+The river flows quietly through the fields.,Beginner,11.3
+The optimal tax literature suggests that income redistribution must be weighed against the deadweight losses of distortionary taxation.,Advanced,64.0
+Variational inference approximates intractable posterior distributions by optimising a lower bound on the log marginal likelihood.,Expert,91.0
+Stochastic differential equations govern diffusion processes where drift and volatility coefficients are functions of the state and time.,Expert,86.7
+She made a shopping list so she would not forget any essential items.,Elementary,27.6
+He counts ten blocks on the table.,Beginner,16.4
+Standardised assessments are frequently criticised for failing to capture the full range of student abilities.,Intermediate,58
+Replication failures in social psychology have prompted calls for mandatory open data sharing and pre-specified analysis protocols.,Advanced,72.5
+The postman delivers letters and packages to every house on the street.,Elementary,23.3
+The framework integrates multi-level governance structures with adaptive management principles to address the spatial and temporal mismatches inherent in transboundary environmental governance.,Advanced,67.4
+Instrumental variables achieve identification of local average treatment effects under monotonicity and exclusion restriction assumptions.,Expert,88.0
+Researchers documented a consistent decline in pollinator populations over the past two decades.,Intermediate,46.1
+She booked her bus ticket in advance to avoid the last-minute rush.,Elementary,30.0
+Epidemiologists tracked the spread of the respiratory illness using contact tracing and mobility data.,Intermediate,43.6
+The experiment showed that warm water dissolves sugar faster than cold water.,Elementary,25.1
+She eats a biscuit with her tea.,Beginner,4.0
+The university introduced mandatory internship components to bridge the gap between academic study and industry.,Intermediate,53.1
+She wears a warm jacket in winter.,Beginner,2.5
+The principal-agent problem arises when contractual incentives fail to align delegated behaviour with the principal's welfare.,Advanced,63.5
+We sit on the grass and talk.,Beginner,9.8
+We water the plants in the morning.,Beginner,17.6
+The room is quiet and tidy.,Beginner,15.6
+Customer feedback surveys revealed consistent dissatisfaction with the response time of the support team.,Intermediate,54.6
+Industrial effluent regulations require companies to treat wastewater before releasing it into natural bodies.,Intermediate,47.8
+He returned the defective product to the shop and received a replacement.,Elementary,24.0
+Deliberative democratic theory holds that legitimate political outcomes must emerge from inclusive processes of reasoned public justification.,Advanced,65.2
+She pours water into the pot and puts it on the stove to heat up.,Beginner,8.7
+Judicial interpretation of constitutional rights must balance individual liberties against compelling state interests under strict scrutiny standards.,Advanced,70.9
+"Hamiltonian Monte Carlo exploits gradient information to propose distant states, dramatically improving mixing efficiency in high-dimensional posteriors.",Expert,83.0
+The information-theoretic capacity of a discrete memoryless channel is achieved by the distribution over input symbols that maximises mutual information with the channel output.,Expert,82.9
+The market was bustling with vendors selling fresh produce and handmade crafts.,Elementary,37.4
+He repaired broken bicycles in the neighbourhood and returned them without charge.,Elementary,31.8
+Lyapunov exponents characterise the rate of exponential divergence of nearby trajectories in chaotic dynamical systems.,Expert,95.3
+Asymptotic normality of MLE follows from Fisher information regularity conditions.,Expert,92.9
+Mental health awareness initiatives in schools aim to reduce stigma and improve early intervention rates.,Intermediate,43.9
+The dog runs to the gate and barks when a stranger comes near.,Beginner,14.5
+Non-identifiability of latent variable models induces rotational invariance in factor loadings.,Expert,88.8
+Fiscal consolidation efforts must balance debt sustainability with the imperative to preserve public investment in productive capacity.,Advanced,70.9
+Ergodicity of Markov chains guarantees that time-averaged empirical distributions converge to the stationary measure under mild regularity conditions.,Expert,88.8
+Semiparametric efficiency bounds constrain the asymptotic variance of regular estimators.,Expert,95.7
+The startup secured seed funding from investors after presenting a scalable revenue model.,Intermediate,47.0
+He carries the heavy bag slowly.,Beginner,2.8
+"Factor models decompose asset returns into systematic risk premia and idiosyncratic noise, enabling more precise portfolio risk attribution.",Advanced,64.6
+Doubly robust estimators remain consistent if either the propensity or outcome model is correctly specified.,Expert,94.6
+"The transmission mechanism of monetary policy operates with variable lags, complicating central bank efforts to achieve precise macroeconomic stabilisation.",Advanced,76.1
+Posterior contraction rates characterise Bayesian nonparametric consistency under misspecification.,Expert,86.8
+The company revised its annual budget to accommodate rising operational costs and workforce expansion.,Intermediate,53.7
+Mediation analysis decomposes total treatment effects into direct paths and indirect paths through intermediate mechanistic variables.,Expert,96.0
+The fire keeps us warm.,Beginner,16.3
+The correlation between income inequality and health disparities is well documented.,Intermediate,44.9
+Persistent homology tracks the birth and death of topological features across filtration scales in point cloud data.,Expert,90.0
+"A comprehensive review of workplace safety regulations highlighted significant gaps in enforcement, particularly within the construction and mining sectors.",Intermediate,47.4
+She writes her name on the paper.,Beginner,4.4
+Intellectual property regimes must reconcile the incentive function of exclusive rights with the social value of knowledge diffusion.,Advanced,69.6
+Small businesses are gradually adopting cloud-based accounting software to streamline financial management.,Intermediate,48.4
+Confounding variables in observational studies necessitate careful covariate adjustment or instrumental variable approaches for causal identification.,Advanced,70.1
+Normalising flows transform simple base densities into complex target distributions via invertible mappings.,Expert,82
+Sustained investment in renewable energy infrastructure is economically and environmentally justified.,Intermediate,46.1
+The Merton model characterises corporate default as the event where asset value falls below the liability threshold at debt maturity.,Advanced,71.8
+The traffic police officer directed vehicles smoothly during peak morning hours.,Elementary,28.4
+Bayesian updating revises prior probability distributions in light of observed evidence to yield posterior beliefs.,Advanced,67.2
+He opens the window to let in fresh air.,Beginner,12.3
+She loves painting pictures.,Beginner,9.2
+The Lucas critique argues that policy evaluation must account for the endogenous response of private agents' expectations.,Advanced,64.3
+Market microstructure analysis examines how trading mechanisms influence price discovery and liquidity provision.,Advanced,75.4
+Attention mechanisms in transformer architectures enable selective aggregation of contextual information across variable-length input sequences.,Advanced,63.6
+Gradient accumulation strategies allow effective training of large-scale models under memory constraints imposed by finite hardware resources.,Advanced,68.3
+Constitutional entrenchment of fundamental rights constrains majoritarian legislative authority to protect minority interests from democratic overreach.,Advanced,67.8
+"Tensor decomposition methods extend matrix factorisation to multi-way arrays, enabling the identification of latent structure in high-order observational data.",Expert,90.2
+The widespread adoption of smartphones has transformed how information is accessed and consumed globally.,Intermediate,51.2
+Passengers waited patiently on the platform as the delayed train finally arrived.,Elementary,27.5
+She encouraged her shy friend to speak up during the group presentation.,Elementary,25.5
+The analysis revealed that urban areas disproportionately bear the burden of air pollution-related illness.,Intermediate,51.1
+She observed how a magnet attracted small iron pieces placed near it.,Elementary,23.4
+Environmental impact assessments are conducted before approving large-scale infrastructure development projects.,Intermediate,48.6
+She packs a lunch box every morning.,Beginner,9.1
+The curriculum revision prioritised critical thinking over rote memorisation.,Intermediate,53.8
+Mixed-methods designs integrate quantitative measurement with qualitative interpretation to produce more comprehensive explanatory accounts.,Advanced,70.4
+The school library organized a reading week to encourage daily reading habits.,Elementary,28.0
+NP-hardness of constraint satisfaction problems implies that no polynomial-time algorithm can solve them in the worst case unless P equals NP.,Expert,87.8
+The bird builds a small nest in the tree using sticks and dry leaves.,Beginner,16.9
+She turns off the lights before leaving.,Beginner,3.6
+Quarterly performance reviews help managers identify skill gaps and set meaningful targets for teams.,Intermediate,47.5
+Jurisdictional conflicts in cross-border insolvency proceedings require harmonised legal frameworks to ensure equitable treatment of creditors.,Advanced,70.7
+"Adversarial training augments empirical risk minimisation with worst-case perturbations, improving robustness at the cost of standard accuracy.",Expert,85.3
+Sensitivity analysis for unmeasured confounding quantifies the degree of violation required to overturn a statistically significant causal estimate.,Expert,88.9
+The prisoner's dilemma structure of collective action problems explains why individually rational strategies often produce collectively suboptimal outcomes.,Advanced,70.8
+The findings challenge assumptions embedded in current public health guidelines.,Intermediate,43.1
+Measurement invariance testing is a prerequisite for meaningful latent variable comparisons across distinct population subgroups.,Advanced,76.0
+"Cross-validation provides a statistically principled estimate of generalisation error, reducing optimistic bias from in-sample performance metrics.",Advanced,77.9
+The Ornstein-Uhlenbeck process is the unique stationary Gaussian Markov process with exponentially decaying autocovariance.,Expert,92.5
+He practised painting landscapes every weekend at the local art club.,Elementary,31.2
+Regularisation techniques such as dropout and weight decay mitigate overfitting in deep neural networks with high-dimensional parameter spaces.,Advanced,71.7
+"Heteroscedasticity violates OLS efficiency assumptions, necessitating robust standard error estimation.",Advanced,62.7
+He surprised his classmate with a hand-made birthday card and a small gift.,Elementary,23.4
+Submodular maximisation admits constant-factor approximation guarantees via greedy algorithms despite the intractability of exact optimisation.,Expert,82
+Rising sea levels pose an existential threat to low-lying island nations and coastal urban populations.,Intermediate,45.0
+Currency misalignments induced by persistent capital flow imbalances can distort trade patterns and trigger competitive devaluations.,Advanced,67.4
+Endogeneity bias in panel regressions is addressed through fixed effects or instrumental variable strategies.,Advanced,72.0
+She sees a butterfly near the flowers.,Beginner,12.1
+The fish is fried in a pan.,Beginner,13.3
+The evidence lower bound decomposes into the expected log-likelihood and the KL divergence between the variational and prior distributions.,Expert,96.2
+She completed her science project before the deadline and submitted it on time.,Elementary,27.9
+The children sit in a circle and listen to the teacher read a story.,Beginner,18
+The cat sits by the window.,Beginner,5.9
+Value-at-risk calculations systematically underestimate tail risk in the presence of fat-tailed return distributions and volatility clustering.,Advanced,63.3
+The vaccination campaign targeted remote communities that historically had limited access to healthcare facilities.,Intermediate,44.1
+He draws a house with a chimney.,Beginner,12.4
+He followed the doctor's advice and rested completely for two days to recover.,Elementary,35.6
+They swim in the clear blue pool.,Beginner,3.0
+Two cats sleep on the warm roof.,Beginner,5.2
+Dirichlet process mixture models provide a nonparametric Bayesian framework for clustering when the number of components is unknown.,Expert,93.9
+The storm uprooted several trees and caused power cuts across the neighbourhood.,Elementary,36.2
+"The school's intervention programme combined mentoring, tutoring, and parental involvement to address chronic absenteeism among vulnerable students.",Intermediate,52.8
+Duration-convexity analysis quantifies the sensitivity of fixed-income portfolio value to parallel and non-parallel shifts in the yield curve.,Advanced,74.8
+"Researchers tracking migration patterns discovered that economic instability, rather than conflict, was the primary driver of displacement in the region.",Intermediate,49.9
+"The children collected dry leaves, coloured them, and pasted them on chart paper to make a collage.",Elementary,32.7
+He cycled to the market every morning to fetch fresh vegetables and milk.,Elementary,36.3
+The sky turns orange in the evening.,Beginner,7.3
+The asymptotic minimax rate for nonparametric density estimation under squared-error loss is determined by the smoothness class of the true density and the intrinsic dimensionality of the support.,Expert,89.3
+The doctrine of legitimate expectations imposes procedural constraints on public authorities seeking to depart from established administrative practice.,Advanced,73.8
+Public health messaging proved more effective when delivered through trusted community figures.,Intermediate,43.1
+Artificial intelligence tools are being integrated into customer service operations to handle routine enquiries.,Intermediate,56.0
+The procurement team renegotiated supplier contracts to achieve cost savings without reducing quality.,Intermediate,47.4
+The children formed a queue and waited quietly while the teacher called them one by one.,Elementary,26.8
+The do-calculus provides a complete graphical criterion for identifying causal effects from observational distributions over structural causal models.,Expert,82
+Automation in manufacturing has raised concerns about long-term employment prospects for low-skilled workers.,Intermediate,44.3
+He plays with his dog in the yard.,Beginner,2.8
+"Universal adversarial perturbations transfer across inputs, revealing input-agnostic vulnerabilities in the learned decision boundaries.",Expert,95.8
+Carbon pricing mechanisms attempt to internalise the environmental cost of greenhouse gas emissions.,Intermediate,49.5
+Graph neural networks propagate node features through localised aggregation operators defined on the adjacency structure.,Expert,84.3
+The bias-variance decomposition formalises the fundamental trade-off between model flexibility and susceptibility to sampling noise.,Advanced,62.8
+Incorporating heterogeneous agent behaviour into macroeconomic models produces distributional predictions that aggregate representative-agent models systematically fail to capture.,Advanced,64.4
+Regression discontinuity designs exploit sharp eligibility thresholds to identify local average treatment effects in quasi-experimental settings.,Expert,94.4
+The butterfly goes through four stages before it becomes fully grown.,Elementary,26.3
+We run races in the playground.,Beginner,4.6
+Healthcare systems in low-income countries face chronic shortages of trained medical personnel and equipment.,Intermediate,55.1
+"The soup is hot, so she waits.",Beginner,18
+The representer theorem guarantees that RKHS regularised solutions are finite kernel expansions.,Expert,85.0
+Expectation propagation achieves faster convergence than mean-field variational Bayes by iteratively matching local moment constraints.,Expert,84.6
+The photography club organized a contest where students captured nature pictures.,Elementary,25.2
+Interior-point methods achieve polynomial-time complexity for linear programming by traversing the interior of the feasible polytope.,Expert,86.4
+Algorithmic accountability frameworks must address the opacity of complex machine learning systems while preserving the computational efficiency that makes them operationally valuable.,Advanced,76.1
+The VC dimension of a hypothesis class determines the sample complexity required for distribution-free PAC learnability.,Expert,92.5
+Transfer learning leverages feature representations learned from large source domains to improve performance on data-scarce target tasks.,Advanced,70.0
+A cool wind blows in the morning.,Beginner,12.3
+The Laplace approximation fits a Gaussian to the posterior mode but fails to capture multi-modality in complex target distributions.,Expert,95.4
+Endogenous growth models attribute long-run productivity gains to the accumulation of human capital and knowledge spillovers.,Advanced,68.0
+The pottery class taught students how to shape clay using their hands.,Elementary,37.9
+The intervention significantly reduced dropout rates among at-risk student populations.,Intermediate,58
+They worked together on the group assignment and submitted it before the deadline.,Elementary,32.0
+She compared prices at three different stores before buying the best value item.,Elementary,29.4
+The organisation adopted a remote-work policy to improve employee well-being and reduce overhead costs.,Intermediate,49.6
+He checked the bus timetable on the notice board before deciding which route to take home.,Elementary,33.9
+The lake is very calm.,Beginner,12.9
+The vegetables are fresh and green.,Beginner,7.0
+Randomised smoothing provides probabilistic robustness certificates by evaluating classifiers on Gaussian-perturbed inputs.,Expert,89.6
+He organised his study table before starting his homework every evening.,Elementary,35.8
